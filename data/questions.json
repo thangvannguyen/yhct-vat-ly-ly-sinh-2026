@@ -1,0 +1,2979 @@
+{
+ "parts": [
+  {
+   "id": "ly-thuyet",
+   "title": "Lý thuyết",
+   "icon": "svg:nguyen-tu"
+  },
+  {
+   "id": "bai-tap",
+   "title": "Bài tập tính toán",
+   "icon": "svg:may-tinh"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "nang-luong",
+   "part": "ly-thuyet",
+   "label": "Bài 1",
+   "title": "Bài mở đầu. Sự biến đổi năng lượng trên cơ thể sống",
+   "short": "Biến đổi năng lượng",
+   "icon": "svg:nang-luong",
+   "num": 1,
+   "name": "Bài 1 · Biến đổi năng lượng",
+   "questions": [
+    {
+     "id": "b1-1",
+     "num": 1,
+     "text": "Mục tiêu của môn học này là",
+     "options": [
+      "A. Phát biểu đúng tên gọi và chỉ ra được vị trí của các cơ quan",
+      "B. Trình bày được nguyên lý và cách thức ứng dụng",
+      "C. Hiểu được nguyên lý chuyển hóa các chất hữu cơ",
+      "D. Hiểu được cơ chế sinh lý bệnh học"
+     ],
+     "correct": "B. Trình bày được nguyên lý và cách thức ứng dụng",
+     "explain": "Lý sinh nghiên cứu các hiện tượng vật lý trong cơ thể sống và các phương pháp vật lý dùng trong y học → mục tiêu là trình bày nguyên lý và cách thức ứng dụng. A là của Giải phẫu, C của Hóa sinh, D của Sinh lý bệnh.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-2",
+     "num": 2,
+     "text": "Trong hoạt động dẫn truyền xung thần kinh, dạng năng lượng đóng vai trò quan trọng nhất là:",
+     "options": [
+      "A. Quang năng",
+      "B. Điện năng",
+      "C. Cơ năng",
+      "D. Hạt nhân năng"
+     ],
+     "correct": "B. Điện năng",
+     "explain": "Xung thần kinh chính là điện thế hoạt động lan truyền dọc màng tế bào — bản chất là hiện tượng điện, nên điện năng giữ vai trò quan trọng nhất.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-3",
+     "num": 3,
+     "text": "Vai trò của nhiệt năng trong cơ thể. Chọn câu SAI.",
+     "options": [
+      "A. Đảm bảo cơ thể có một nhiệt độ bên trong cần thiết cho các phản ứng chuyển hóa diễn ra bình thường",
+      "B. Nhiệt năng là dạng năng lượng có được do chuyển động nhiệt hỗn loạn của các phân tử cấu tạo nên vật chất",
+      "C. Trong cơ thể chỉ tồn tại một quá trình tạo ra nhiệt năng cần thiết cho cơ thể mà không có sự loại bỏ nhiệt năng ra khỏi cơ thể",
+      "D. Để duy trì hoạt động của cơ thể và giữ cho cơ thể ở trạng thái cân bằng"
+     ],
+     "correct": "C. Trong cơ thể chỉ tồn tại một quá trình tạo ra nhiệt năng cần thiết cho cơ thể mà không có sự loại bỏ nhiệt năng ra khỏi cơ thể",
+     "explain": "Cơ thể vừa sinh nhiệt (chuyển hóa) vừa thải nhiệt (bức xạ, đối lưu, bay hơi mồ hôi…) để giữ thân nhiệt ổn định. Nói \"chỉ tạo ra nhiệt mà không loại bỏ nhiệt\" là sai.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-4",
+     "num": 4,
+     "text": "Một người đứng dưới ánh nắng mặt trời lâu sẽ cảm thấy nóng và đổ mồ hôi. Quá trình này liên quan chủ yếu đến sự chuyển đổi năng lượng nào",
+     "options": [
+      "A. Quang năng → nhiệt năng",
+      "B. Cơ năng → điện năng",
+      "C. Hóa năng → quang năng",
+      "D. Điện năng → nhiệt năng"
+     ],
+     "correct": "A. Quang năng → nhiệt năng",
+     "explain": "Ánh sáng mặt trời (quang năng) bị da hấp thụ và chuyển thành nhiệt năng → thấy nóng, cơ thể đổ mồ hôi để thải bớt nhiệt.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-5",
+     "num": 5,
+     "text": "Trong quá trình co cơ, năng lượng hóa học chứa trong ATP được chuyển hóa chủ yếu thành",
+     "options": [
+      "A. Năng lượng cơ học và nhiệt năng",
+      "B. Quang năng và điện năng",
+      "C. Điện năng và hạt nhân năng",
+      "D. Hóa năng và quang năng"
+     ],
+     "correct": "A. Năng lượng cơ học và nhiệt năng",
+     "explain": "Năng lượng ATP dùng cho co cơ chỉ một phần thành công cơ học, phần còn lại tỏa ra dưới dạng nhiệt — vì vậy vận động làm người nóng lên.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-6",
+     "num": 6,
+     "text": "Trong cơ thể người, quá trình nào dưới đây thể hiện sự chuyển hóa trực tiếp từ hóa năng thành cơ năng",
+     "options": [
+      "A. Võng mạc tiếp nhận ánh sáng",
+      "B. Tim co bóp đẩy máu đi khắp cơ thể",
+      "C. Da hấp thụ nhiệt từ môi trường",
+      "D. Tai tiếp nhận sóng âm"
+     ],
+     "correct": "B. Tim co bóp đẩy máu đi khắp cơ thể",
+     "explain": "Cơ tim dùng hóa năng (ATP) để co bóp, sinh công cơ học đẩy máu đi → hóa năng chuyển trực tiếp thành cơ năng. A: quang → điện; C: hấp thụ nhiệt; D: sóng âm (cơ) → xung thần kinh.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-7",
+     "num": 7,
+     "text": "Dạng năng lượng chủ yếu đi vào cơ thể con người là",
+     "options": [
+      "A. Điện năng",
+      "B. Nhiệt năng",
+      "C. Hóa năng của thức ăn",
+      "D. Quang năng"
+     ],
+     "correct": "C. Hóa năng của thức ăn",
+     "explain": "Năng lượng đi vào cơ thể chủ yếu là hóa năng chứa trong thức ăn (protid, lipid, glucid).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-8",
+     "num": 8,
+     "text": "Các chất dinh dưỡng sau khi hấp thụ sẽ được vận chuyển tới đâu để tham gia chuyển hóa",
+     "options": [
+      "A. Gan",
+      "B. Phổi",
+      "C. Tim",
+      "D. Các tế bào"
+     ],
+     "correct": "D. Các tế bào",
+     "explain": "Sau khi hấp thụ, chất dinh dưỡng được máu đưa tới các tế bào — nơi diễn ra các phản ứng chuyển hóa giải phóng năng lượng.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-9",
+     "num": 9,
+     "text": "Nguồn cung cấp hóa năng chủ yếu cho cơ thể là",
+     "options": [
+      "A. Vitamin và nước",
+      "B. Protein, lipid, glucid",
+      "C. Muối khoáng",
+      "D. Oxy và CO₂"
+     ],
+     "correct": "B. Protein, lipid, glucid",
+     "explain": "Protein, lipid, glucid là ba nhóm chất sinh năng lượng. Vitamin, nước, muối khoáng không cung cấp năng lượng; O₂ chỉ tham gia oxy hóa.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-10",
+     "num": 10,
+     "text": "Theo định luật bảo toàn năng lượng, trong cơ thể sống",
+     "options": [
+      "A. Năng lượng tự sinh ra và mất đi hoàn toàn.",
+      "B. Năng lượng chỉ tồn tại dưới dạng nhiệt năng.",
+      "C. Năng lượng không tự sinh ra hoặc mất đi, chỉ chuyển từ dạng này sang dạng khác.",
+      "D. Năng lượng chỉ chuyển từ nhiệt năng sang hóa năng."
+     ],
+     "correct": "C. Năng lượng không tự sinh ra hoặc mất đi, chỉ chuyển từ dạng này sang dạng khác.",
+     "explain": "Định luật bảo toàn năng lượng: năng lượng không tự sinh ra cũng không tự mất đi, chỉ chuyển từ dạng này sang dạng khác — cơ thể sống cũng tuân theo định luật này.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-11",
+     "num": 11,
+     "text": "Khi nói về sự biến đổi của các dạng năng lượng trong cơ thể sống. Chọn câu SAI",
+     "options": [
+      "A. Năng lượng vào cơ thể: Chủ yếu là hóa năng của thức ăn: Protid, lipid, glucid",
+      "B. Năng lượng chuyển hóa trong cơ thể: Các chất hấp thụ được vận chuyển tới các tế bào, và tại đây tham gia vào các phản ứng chuyển hóa phức tạp",
+      "C. Năng lượng rời cơ thể: Chủ yếu là dưới dạng hóa năng của các chất bài tiết, động năng, điện năng và nhiệt năng",
+      "D. Sự sống là sự tồn tại của vật chất, năng lượng và sự trao đổi chất, biến đổi của chúng theo những quy luật chặt chẽ và luôn biến động"
+     ],
+     "correct": "D. Sự sống là sự tồn tại của vật chất, năng lượng và sự trao đổi chất, biến đổi của chúng theo những quy luật chặt chẽ và luôn biến động",
+     "explain": "A, B, C đúng — là 3 giai đoạn: năng lượng vào → chuyển hóa trong tế bào → rời cơ thể. D diễn đạt sai: sự sống là sự tồn tại của vật chất, năng lượng và thông tin cùng sự trao đổi, biến đổi của chúng.",
+     "tip": "Năng lượng: VÀO (hóa năng thức ăn) → CHUYỂN HÓA (tại tế bào) → RA (hóa năng chất thải, động năng, điện năng, nhiệt năng).",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b1-12",
+     "num": 12,
+     "text": "Ứng dụng kiến thức biến đổi năng lượng trong điều dưỡng: Khi theo dõi thân nhiệt của người bệnh sau khi vận động mạnh, điều dưỡng nhận thấy thân nhiệt tăng. Hiện tượng này được giải thích phù hợp nhất bằng kiến thức lý sinh nào?",
+     "options": [
+      "A. Cơ thể chuyển hóa hoàn toàn nhiệt năng thành điện năng.",
+      "B. Năng lượng hóa học trong cơ thể được chuyển hóa một phần thành nhiệt năng khi hoạt động cơ.",
+      "C. Cơ thể hấp thụ hoàn toàn nhiệt năng từ môi trường bên ngoài.",
+      "D. Năng lượng cơ học được chuyển hóa hoàn toàn thành quang năng."
+     ],
+     "correct": "B. Năng lượng hóa học trong cơ thể được chuyển hóa một phần thành nhiệt năng khi hoạt động cơ.",
+     "explain": "Khi vận động, hóa năng (ATP) chỉ một phần chuyển thành cơ năng, phần lớn tỏa ra thành nhiệt → thân nhiệt tăng.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    }
+   ]
+  },
+  {
+   "id": "chuyen-dong-vat-chat",
+   "part": "ly-thuyet",
+   "label": "Bài 2",
+   "title": "Chuyển động vật chất trong cơ thể",
+   "short": "Chuyển động vật chất",
+   "icon": "svg:tuan-hoan",
+   "num": 2,
+   "name": "Bài 2 · Chuyển động vật chất",
+   "questions": [
+    {
+     "id": "b2-1",
+     "num": 1,
+     "text": "Biết rằng: Đòn bẩy loại 1: Có điểm tựa nằm giữa lực tác dụng và tải. Đòn bẩy loại 2: Có điểm tựa nằm ở 1 đầu của thanh, lực tác dụng áp vào đầu còn lại, và tải đặt vào khoảng giữa của thanh. Đòn bẩy loại 3: Có điểm tựa đặt ở 1 đầu, tải đặt vào đầu kia, còn lực tác dụng ở khoảng giữa của thanh. Khi chúng ta đứng trên 1 chân và nhón cao gót chân là 1 trường hợp về đòn bẩy loại:",
+     "options": [
+      "A. (2)",
+      "B. (1)",
+      "C. (3)",
+      "D. Không xác định được"
+     ],
+     "correct": "A. (2)",
+     "explain": "Nhón gót: điểm tựa ở mũi bàn chân (một đầu), lực cơ bắp chân kéo ở gót (đầu kia), trọng lượng cơ thể đặt ở khoảng giữa (cổ chân) → tải ở giữa = đòn bẩy loại 2.",
+     "tip": "Loại 1: điểm tựa ở giữa · Loại 2: TẢI ở giữa · Loại 3: LỰC ở giữa.",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-2",
+     "num": 2,
+     "text": "Dung dịch trong cơ thể sinh vật KHÔNG có vai trò nào sau đây",
+     "options": [
+      "A. Biến đổi của các dạng năng lượng trong cơ thể sống",
+      "B. Bao bọc và bảo vệ các tổ chức",
+      "C. Là môi trường để thực hiện hàng loạt các phản ứng hóa sinh",
+      "D. Dẫn truyền các xung điện sinh vật"
+     ],
+     "correct": "A. Biến đổi của các dạng năng lượng trong cơ thể sống",
+     "explain": "Dung dịch trong cơ thể: bao bọc, bảo vệ các tổ chức; là môi trường cho phản ứng hóa sinh; dẫn truyền xung điện sinh vật. \"Biến đổi các dạng năng lượng\" không phải vai trò của dung dịch.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-3",
+     "num": 3,
+     "text": "Dung dịch nào sau đây thuộc loại dung dịch không điện ly trong cơ thể người",
+     "options": [
+      "A. Dung dịch NaCl",
+      "B. Dung dịch KCl",
+      "C. Dung dịch glucose",
+      "D. Dung dịch CaCl₂"
+     ],
+     "correct": "C. Dung dịch glucose",
+     "explain": "Glucose hòa tan dưới dạng phân tử, không phân ly thành ion → dung dịch không điện ly. NaCl, KCl, CaCl₂ đều phân ly thành ion.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-4",
+     "num": 4,
+     "text": "Đặc điểm của dung dịch keo là",
+     "options": [
+      "A. Các chất tan phân ly hoàn toàn thành ion",
+      "B. Hạt chất tan có kích thước trung gian và khuếch tán chậm",
+      "C. Không chứa nước",
+      "D. Chỉ tồn tại ở trạng thái khí"
+     ],
+     "correct": "B. Hạt chất tan có kích thước trung gian và khuếch tán chậm",
+     "explain": "Dung dịch keo có hạt chất tan kích thước trung gian (lớn hơn phân tử thường), khuếch tán chậm và không phân ly thành ion.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-5",
+     "num": 5,
+     "text": "Trong huyết tương máu, ion Na⁺ và Cl⁻ tồn tại chủ yếu dưới dạng",
+     "options": [
+      "A. Dung dịch keo",
+      "B. Dung dịch đại phân tử",
+      "C. Dung dịch điện ly",
+      "D. Dung dịch không điện ly"
+     ],
+     "correct": "C. Dung dịch điện ly",
+     "explain": "Na⁺, Cl⁻ là các ion tự do do muối phân ly → tồn tại dưới dạng dung dịch điện ly.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-6",
+     "num": 6,
+     "text": "Phát biểu nào sau đây đúng về sự khác nhau giữa dung dịch keo và dung dịch điện ly trong cơ thể",
+     "options": [
+      "A. Dung dịch keo có khả năng phân ly thành ion mạnh hơn",
+      "B. Dung dịch điện ly chứa các hạt có kích thước lớn hơn dung dịch keo",
+      "C. Dung dịch keo chứa các hạt phân tán kích thước trung gian, còn dung dịch điện ly tạo ion tự do",
+      "D. Hai loại dung dịch có tính chất hoàn toàn giống nhau"
+     ],
+     "correct": "C. Dung dịch keo chứa các hạt phân tán kích thước trung gian, còn dung dịch điện ly tạo ion tự do",
+     "explain": "Khác biệt cốt lõi: dung dịch keo chứa hạt phân tán kích thước trung gian; dung dịch điện ly có chất tan phân ly thành ion tự do.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-7",
+     "num": 7,
+     "text": "Khi cơ thể bị mất nước nghiêm trọng, việc truyền dung dịch NaCl 0,9% có tác dụng chủ yếu vì",
+     "options": [
+      "A. Cung cấp protein cho máu",
+      "B. Bổ sung chất điện ly giúp cân bằng áp suất thẩm thấu",
+      "C. Tạo thêm dung dịch keo trong máu",
+      "D. Làm tăng số lượng hồng cầu"
+     ],
+     "correct": "B. Bổ sung chất điện ly giúp cân bằng áp suất thẩm thấu",
+     "explain": "NaCl 0,9% là dung dịch đẳng trương: bù nước và chất điện ly (Na⁺, Cl⁻), giúp duy trì cân bằng áp suất thẩm thấu. Không cung cấp protein hay tạo keo.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-8",
+     "num": 8,
+     "text": "Định luật bảo toàn năng lượng (hay phương trình Bernoulli). Chọn câu đúng",
+     "options": [
+      "A. Đại lượng p là áp suất thuỷ lực",
+      "B. Đại lượng ρgh là áp suất thuỷ động",
+      "C. Đại lượng ρv²/2 là áp suất thuỷ tĩnh",
+      "D. Áp suất chất lỏng không nhớt chảy theo ống nằm ngang sẽ tăng tại nơi nào tốc độ chảy tăng."
+     ],
+     "correct": "A. Đại lượng p là áp suất thuỷ lực",
+     "explain": "Trong p + ρgh + ρv²/2 = const: p là áp suất thủy lực, ρgh là áp suất thủy tĩnh, ρv²/2 là áp suất thủy động. D sai: ống nằm ngang, chỗ tốc độ tăng thì áp suất giảm.",
+     "tip": "p – Lực, ρgh – Tĩnh, ρv²/2 – Động.",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-9",
+     "num": 9,
+     "text": "Dòng chảy tầng của máu, trong ống mạch máu có đặc điểm nào sau đây là SAI",
+     "options": [
+      "A. Trường hợp ống mạch máu nằm ngang: chất lỏng chuyển động chỉ nhờ chênh lệch áp suất giữa 2 đầu ống mà không cần xét đến trọng lực",
+      "B. Trường hợp ống mạch máu không nằm ngang: phải xét đến cả trọng lực",
+      "C. Khi người đang đứng, tim bơm máu lên đầu thì khó hơn bơm máu xuống chi dưới",
+      "D. Tốc độ dòng chảy tại trục ống là nhỏ nhất và tăng dần theo hướng xa tâm"
+     ],
+     "correct": "D. Tốc độ dòng chảy tại trục ống là nhỏ nhất và tăng dần theo hướng xa tâm",
+     "explain": "Dòng chảy tầng: tốc độ LỚN NHẤT ở trục ống và giảm dần về phía thành (lớp sát thành gần như đứng yên). D nói ngược nên sai.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-10",
+     "num": 10,
+     "text": "Trong hệ tuần hoàn, van tĩnh mạch có vai trò",
+     "options": [
+      "A. Tăng tốc độ máu chảy.",
+      "B. Ngăn máu chảy ngược chiều, giúp máu trở về tim",
+      "C. Điều hòa nhiệt độ cơ thể.",
+      "D. Giảm lượng máu đến các cơ quan."
+     ],
+     "correct": "B. Ngăn máu chảy ngược chiều, giúp máu trở về tim",
+     "explain": "Van tĩnh mạch chỉ cho máu chảy một chiều về tim, ngăn máu chảy ngược (nhất là ở chi dưới khi đứng).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-11",
+     "num": 11,
+     "text": "Hệ thống mạch máu người. Chọn câu SAI",
+     "options": [
+      "A. Trong lòng tất cả các động mạch đều có hệ thống van giống như tĩnh mạch.",
+      "B. Sự co giãn của cơ trơn để thay đổi tiết diện lòng mạch được điều khiển bởi hệ thần kinh thực vật và các nội tiết tố",
+      "C. Các van tĩnh mạch làm cho dòng máu chỉ chảy được từ các tĩnh mạch nhỏ về tĩnh mạch lớn rồi về tim",
+      "D. Thành động mạch đóng vai trò quan trọng để duy trì dòng chảy liên tục và tăng thêm áp suất dòng chảy nhờ tính đàn hồi của nó"
+     ],
+     "correct": "A. Trong lòng tất cả các động mạch đều có hệ thống van giống như tĩnh mạch.",
+     "explain": "Lòng động mạch không có hệ thống van như tĩnh mạch. B, C, D đều đúng: cơ trơn do thần kinh thực vật, nội tiết điều khiển; van tĩnh mạch giữ dòng một chiều; thành động mạch đàn hồi giữ dòng chảy liên tục.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-12",
+     "num": 12,
+     "text": "Theo nguyên lý bảo toàn năng lượng (Bernoulli), tại đoạn mạch có tiết diện nhỏ hơn thì",
+     "options": [
+      "A. Vận tốc máu tăng và áp suất tĩnh giảm.",
+      "B. Vận tốc máu giảm và áp suất tĩnh tăng.",
+      "C. Cả vận tốc và áp suất đều tăng.",
+      "D. Cả vận tốc và áp suất đều giảm."
+     ],
+     "correct": "A. Vận tốc máu tăng và áp suất tĩnh giảm.",
+     "explain": "Phương trình liên tục S·v = const → tiết diện nhỏ thì vận tốc tăng. Bernoulli p + ρv²/2 = const → vận tốc tăng thì áp suất tĩnh giảm.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-13",
+     "num": 13,
+     "text": "Một động mạch bị hẹp do mảng xơ vữa làm tiết diện lòng mạch giảm. Theo các định luật bảo toàn thể tích và năng lượng, hiện tượng nào sau đây xảy ra tại vị trí hẹp",
+     "options": [
+      "A. Vận tốc máu giảm, áp suất tăng.",
+      "B. Vận tốc máu tăng, áp suất giảm.",
+      "C. Vận tốc và áp suất đều tăng.",
+      "D. Vận tốc và áp suất đều giảm."
+     ],
+     "correct": "B. Vận tốc máu tăng, áp suất giảm.",
+     "explain": "Chỗ hẹp: S giảm → v tăng (bảo toàn thể tích: S·v = const) → p giảm (bảo toàn năng lượng: p + ρv²/2 = const).",
+     "tip": "Hẹp → nhanh → áp suất giảm.",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-14",
+     "num": 14,
+     "text": "Khi nói về cơ chế hít vào. Chọn câu SAI",
+     "options": [
+      "A. Áp suất trong các phế nang tăng lên, làm cho không khí di chuyển thành dòng từ môi trường vào phổi.",
+      "B. Tăng thể tích lồng ngực bằng cách nâng các xương sườn lên và hạ cơ hoành xuống.",
+      "C. Phổi ở trạng thái giãn căng do tổ chức phổi có tính đàn hồi.",
+      "D. Khoang màng phổi ngăn cách phổi và lồng ngực"
+     ],
+     "correct": "A. Áp suất trong các phế nang tăng lên, làm cho không khí di chuyển thành dòng từ môi trường vào phổi.",
+     "explain": "Hít vào: lồng ngực nở → áp suất trong phế nang GIẢM xuống thấp hơn áp suất khí quyển nên không khí đi vào phổi. A nói \"tăng lên\" là sai.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-15",
+     "num": 15,
+     "text": "Khi nói về cơ chế thở ra. Chọn câu SAI",
+     "options": [
+      "A. Dòng khí di chuyển từ phổi ra ngoài",
+      "B. Thể tích lồng ngực giảm xuống.",
+      "C. Các phế nang giãn ra",
+      "D. Áp suất không khí trong các phế nang tăng lên cao hơn áp suất khí quyển."
+     ],
+     "correct": "C. Các phế nang giãn ra",
+     "explain": "Thở ra: lồng ngực thu nhỏ, phế nang co lại (không giãn ra) → áp suất phế nang tăng cao hơn khí quyển → khí đi ra ngoài.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-16",
+     "num": 16,
+     "text": "Các quy luật khuếch tán khí. Chọn câu SAI",
+     "options": [
+      "A. Lượng khí CO2 hòa tan vào dung dịch máu tỷ lệ thuận với nồng độ muối và các chất hòa tan trong đó như Lipid, protein,...",
+      "B. Sự thâm nhập của khí vào máu không chỉ đơn thuần phụ thuộc vào đặc điểm của chất khí mà còn phụ thuộc vào thành phần của máu.",
+      "C. Lượng khí thâm nhập được vào chất lỏng tỷ lệ thuận với áp suất riêng phần của chất khí đó trên bề mặt chất lỏng.",
+      "D. Sự vận chuyển khí trong phổi tuân theo quy luật về khuếch tán khí."
+     ],
+     "correct": "A. Lượng khí CO2 hòa tan vào dung dịch máu tỷ lệ thuận với nồng độ muối và các chất hòa tan trong đó như Lipid, protein,...",
+     "explain": "Lượng khí hòa tan vào máu tỉ lệ NGHỊCH với nồng độ muối và các chất hòa tan (lipid, protein…), không phải tỉ lệ thuận.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-17",
+     "num": 17,
+     "text": "Trong cơ chế hít vào bình thường, trình tự biến đổi nào dưới đây là đúng",
+     "options": [
+      "A. Áp suất phế nang giảm → Thể tích lồng ngực tăng → Không khí đi vào phổi.",
+      "B. Thể tích lồng ngực tăng → Áp suất phế nang giảm → Không khí đi vào phổi.",
+      "C. Không khí đi vào phổi → Thể tích lồng ngực tăng → Áp suất phế nang giảm.",
+      "D. Thể tích lồng ngực tăng → Không khí đi vào phổi → Áp suất phế nang giảm."
+     ],
+     "correct": "B. Thể tích lồng ngực tăng → Áp suất phế nang giảm → Không khí đi vào phổi.",
+     "explain": "Cơ hô hấp co → thể tích lồng ngực tăng trước → áp suất phế nang giảm dưới áp suất khí quyển → không khí đi vào phổi.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-18",
+     "num": 18,
+     "text": "Yếu tố quan trọng nhất quyết định sự khuếch tán O₂ từ phế nang vào máu là:",
+     "options": [
+      "A. Áp suất máu trong mao mạch",
+      "B. Chênh lệch phân áp O₂ giữa phế nang và máu",
+      "C. Nồng độ glucose trong máu",
+      "D. Nhiệt độ cơ thể"
+     ],
+     "correct": "B. Chênh lệch phân áp O₂ giữa phế nang và máu",
+     "explain": "Khí khuếch tán từ nơi phân áp cao sang nơi phân áp thấp; chênh lệch phân áp O₂ giữa phế nang và máu mao mạch là động lực chính.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-19",
+     "num": 19,
+     "text": "Trong phổi người, CO₂ khuếch tán từ máu vào phế nang mặc dù chênh lệch phân áp nhỏ hơn O₂ vì:",
+     "options": [
+      "A. CO₂ có khối lượng phân tử nhỏ hơn",
+      "B. CO₂ tan trong máu tốt hơn O₂",
+      "C. Phổi hấp thụ CO₂ chủ động",
+      "D. CO₂ được vận chuyển bằng bạch cầu"
+     ],
+     "correct": "B. CO₂ tan trong máu tốt hơn O₂",
+     "explain": "CO₂ hòa tan trong máu tốt hơn O₂ nhiều lần (khoảng 20 lần) nên vẫn khuếch tán nhanh dù chênh lệch phân áp nhỏ.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b2-20",
+     "num": 20,
+     "text": "Phần lớn O₂ trong máu được vận chuyển dưới dạng nào",
+     "options": [
+      "A. Hòa tan trực tiếp trong huyết tương",
+      "B. Kết hợp với hemoglobin tạo oxyhemoglobin",
+      "C. Kết hợp với ion Na⁺",
+      "D. Dưới dạng khí tự do trong hồng cầu"
+     ],
+     "correct": "B. Kết hợp với hemoglobin tạo oxyhemoglobin",
+     "explain": "Phần lớn O₂ (khoảng 97–98%) gắn với hemoglobin tạo oxyhemoglobin; chỉ một phần nhỏ hòa tan trong huyết tương.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    }
+   ]
+  },
+  {
+   "id": "dien-sinh-hoc",
+   "part": "ly-thuyet",
+   "label": "Bài 3",
+   "title": "Các hiện tượng điện sinh học và ứng dụng",
+   "short": "Điện sinh học",
+   "icon": "svg:dien-tim",
+   "num": 3,
+   "name": "Bài 3 · Điện sinh học",
+   "questions": [
+    {
+     "id": "b3-1",
+     "num": 1,
+     "text": "Điện thế nghỉ màng tế bào. Chọn câu ĐÚNG",
+     "options": [
+      "A. Các ion tích điện dương và âm phân bố không đồng đều ở cả 2 bên màng",
+      "B. Sự khác nhau về nồng độ và điện tích cũng như tính thấm qua màng đã thiết lập nên điện thế nghỉ màng tế bào.",
+      "C. Điện thế nghỉ màng tế bào là tổng điện thế cân bằng của từng ion, phụ thuộc vào tính thấm qua màng của ion đó.",
+      "D. Tất cả đều đúng"
+     ],
+     "correct": "D. Tất cả đều đúng",
+     "explain": "Cả 3 ý đều đúng: ion phân bố không đều hai bên màng; chênh lệch nồng độ, điện tích và tính thấm tạo nên điện thế nghỉ; điện thế nghỉ là tổng hợp điện thế cân bằng của các ion theo tính thấm của chúng.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-2",
+     "num": 2,
+     "text": "Điện thế cân bằng của một ion. Chọn câu SAI",
+     "options": [
+      "A. Điện thế cân bằng của ion không phụ thuộc vào Gradient nồng độ của ion đó",
+      "B. Có thể tính bằng phương trình Nernst",
+      "C. Điện thế cân bằng của ion K⁺ thường có giá trị âm ở bên trong màng tế bào so với bên ngoài màng tế bào",
+      "D. Là điểm mà gradient nồng độ của ion đó cân bằng với gradient tĩnh điện"
+     ],
+     "correct": "A. Điện thế cân bằng của ion không phụ thuộc vào Gradient nồng độ của ion đó",
+     "explain": "Điện thế cân bằng tính theo phương trình Nernst, phụ thuộc trực tiếp vào tỉ số nồng độ (gradient nồng độ) của ion hai bên màng → A sai.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-3",
+     "num": 3,
+     "text": "Gradient nồng độ. Chọn câu ĐÚNG",
+     "options": [
+      "A. Các ion khác nhau có sự chênh lệch gradient nồng độ ở 2 bên màng và có tính thấm qua màng tế bào giống nhau nên các loại ion khác nhau đều có điện thế cân bằng như nhau",
+      "B. Là sự hình thành bậc thang nồng độ giữa 2 bên màng",
+      "C. Gradient nồng độ đẩy ion K+ và những anion chưa ghép cặp mang điện tích âm ra khỏi màng tế bào theo kênh “rò rỉ”",
+      "D. Gradient nồng độ kéo các ion K+ trở lại tế bào"
+     ],
+     "correct": "B. Là sự hình thành bậc thang nồng độ giữa 2 bên màng",
+     "explain": "Gradient nồng độ là \"bậc thang\" nồng độ giữa hai bên màng; nó đẩy K⁺ đi ra. Kéo K⁺ trở lại là gradient tĩnh điện (D sai); anion lớn không ra được (C sai); mỗi ion có tính thấm khác nhau nên điện thế cân bằng khác nhau (A sai).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-4",
+     "num": 4,
+     "text": "Gradient tĩnh điện. Chọn câu ĐÚNG",
+     "options": [
+      "A. Kéo các ion K+ trở lại trong tế bào",
+      "B. Gradient tĩnh điện được hình thành do sự chuyển động của rất nhiều ion, nên điều này ảnh hưởng đến gradient nồng độ tổng thể đã được thiết lập trước đó.",
+      "C. Là sự hình thành bậc thang nồng độ",
+      "D. Đẩy ion K+ và những anion chưa ghép cặp mang điện tích âm ra khỏi màng tế bào theo kênh “rò rỉ”"
+     ],
+     "correct": "A. Kéo các ion K+ trở lại trong tế bào",
+     "explain": "K⁺ đi ra làm mặt trong màng âm hơn → lực tĩnh điện kéo K⁺ trở lại tế bào. C, D là đặc điểm của gradient nồng độ.",
+     "tip": "Gradient nồng độ ĐẨY K⁺ ra — gradient tĩnh điện KÉO K⁺ vào.",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-5",
+     "num": 5,
+     "text": "Trong quá trình hình thành điện thế động của tế bào thần kinh, sự kiện nào trực tiếp gây ra giai đoạn khử cực của màng tế bào",
+     "options": [
+      "A. Kênh Na⁺ đóng, kênh K⁺ mở làm K⁺ đi ra khỏi tế bào.",
+      "B. Kênh Na⁺ mở, Na⁺ đi vào trong tế bào làm điện thế màng tăng nhanh.",
+      "C. Kênh K⁺ đóng, làm K⁺ tích tụ bên ngoài tế bào.",
+      "D. Bơm Na⁺/K⁺ ngừng hoạt động, làm điện thế màng tăng nhanh."
+     ],
+     "correct": "B. Kênh Na⁺ mở, Na⁺ đi vào trong tế bào làm điện thế màng tăng nhanh.",
+     "explain": "Khử cực do kênh Na⁺ mở, Na⁺ đi ồ ạt vào trong → điện thế màng tăng nhanh (âm → dương). A mô tả giai đoạn tái cực.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-6",
+     "num": 6,
+     "text": "Hiện tượng dẫn truyền xung thần kinh theo kiểu dẫn truyền nhảy cóc xảy ra ở đâu",
+     "options": [
+      "A. Dọc toàn bộ màng sợi trục, kể cả các vùng có bao myelin.",
+      "B. Chỉ tại các vùng có bao myelin bao phủ sợi trục.",
+      "C. Từ nút Ranvier này sang nút Ranvier tiếp theo trên sợi trục có bao myelin.",
+      "D. Chỉ tại thân tế bào thần kinh và các sợi nhánh."
+     ],
+     "correct": "C. Từ nút Ranvier này sang nút Ranvier tiếp theo trên sợi trục có bao myelin.",
+     "explain": "Trên sợi trục có myelin, điện thế hoạt động chỉ phát sinh tại các nút Ranvier (chỗ không có myelin) → xung \"nhảy\" từ nút này sang nút kế tiếp.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-7",
+     "num": 7,
+     "text": "Đặc điểm nào sau đây giải thích vì sao dẫn truyền nhảy cóc nhanh hơn dẫn truyền liên tục",
+     "options": [
+      "A. Ion Na⁺ và K⁺ trao đổi qua màng tại mọi vị trí trên sợi trục.",
+      "B. Điện thế hoạt động được tái tạo chủ yếu tại các nút Ranvier, giúp giảm số vùng màng cần khử cực.",
+      "C. Bao myelin làm tăng sự khuếch tán ion xuyên qua màng tế bào.",
+      "D. Bơm Na⁺/K⁺ trực tiếp tạo ra điện thế hoạt động tại từng nút Ranvier."
+     ],
+     "correct": "B. Điện thế hoạt động được tái tạo chủ yếu tại các nút Ranvier, giúp giảm số vùng màng cần khử cực.",
+     "explain": "Myelin cách điện nên điện thế hoạt động chỉ tái tạo tại các nút Ranvier → ít vùng màng phải khử cực → dẫn truyền nhanh hơn dẫn truyền liên tục.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-8",
+     "num": 8,
+     "text": "Phương pháp ghi điện tim. Chọn câu SAI",
+     "options": [
+      "A. Phương pháp ghi phổ biến nhất là các điện cực được đặt trên 2 tay và chân trái",
+      "B. Hiệu điện thế ghi được giữa 2 điểm của cơ thể gọi là chuyển đạo tim",
+      "C. Để ghi được điện tim ta chọn những điểm mà giữa chúng có hiệu điện thế nhỏ nhất",
+      "D. Nếu các điện cực được đặt trên ngực thì các tín hiệu thu được sẽ lớn và ít có khả năng bị “nhiễu” bởi các tín hiệu điện sinh vật khác"
+     ],
+     "correct": "C. Để ghi được điện tim ta chọn những điểm mà giữa chúng có hiệu điện thế nhỏ nhất",
+     "explain": "Để ghi điện tim phải chọn những điểm có hiệu điện thế LỚN nhất (tín hiệu rõ, ít nhiễu) → C sai.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-9",
+     "num": 9,
+     "text": "Mối liên hệ giữa các sóng của 1 đoạn ECG với các chẩn đoán hoạt động của tim. Chọn câu SAI",
+     "options": [
+      "A. Đơn sóng P đặc trưng cho sự phát sinh xung điện tại nút SA và sự kích hoạt tiếp theo cả tâm nhĩ. Biên độ sóng P cao hơn mức bình thường có thể liên quan đến sự kích thích bị rối loạn của tâm nhĩ.",
+      "B. Phức hợp QRS phản ánh khử cực tâm thất và sự lan truyền xung điện động đến hệ cơ co của tâm thất. Trong trường hợp rung thất, sóng R không rõ rệt.",
+      "C. Đơn sóng T phản ánh trạng thái kích thích của tâm thất.",
+      "D. Đường đẳng thế giữa T và P của chu kỳ sau là giai đoạn toàn bộ tim ở trạng thái nghỉ"
+     ],
+     "correct": "C. Đơn sóng T phản ánh trạng thái kích thích của tâm thất.",
+     "explain": "Sóng T phản ánh giai đoạn tái cực (hồi phục) của tâm thất, không phải trạng thái kích thích. Khử cực tâm thất là phức hợp QRS.",
+     "tip": "P: khử cực nhĩ · QRS: khử cực thất · T: tái cực thất.",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-10",
+     "num": 10,
+     "text": "Các hiện tượng điện sinh học ở cơ thể sống như ECG, EEG, EMG giúp ta hiểu được",
+     "options": [
+      "A. Trạng thái hoạt động của các nhóm tế bào",
+      "B. Sự chuyển hóa năng lượng",
+      "C. Sự trao đổi chất",
+      "D. Sự trao đổi khí"
+     ],
+     "correct": "A. Trạng thái hoạt động của các nhóm tế bào",
+     "explain": "ECG, EEG, EMG ghi điện thế sinh học của tim, não, cơ → phản ánh trạng thái hoạt động của các nhóm tế bào đó.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-11",
+     "num": 11,
+     "text": "Trong kỹ thuật ghi điện tim (ECG), các điện cực gắn trên cơ thể có chức năng",
+     "options": [
+      "A. Phát dòng điện kích thích tim hoạt động.",
+      "B. Thu nhận hiệu điện thế sinh học phát sinh trong quá trình khử cực và tái cực cơ tim.",
+      "C. Đo điện trở của máu trong động mạch.",
+      "D. Tạo từ trường để khảo sát hoạt động tim."
+     ],
+     "correct": "B. Thu nhận hiệu điện thế sinh học phát sinh trong quá trình khử cực và tái cực cơ tim.",
+     "explain": "Điện cực ECG chỉ thu nhận (không phát) hiệu điện thế sinh học do cơ tim khử cực – tái cực tạo ra.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-12",
+     "num": 12,
+     "text": "Trong quá trình hình thành tín hiệu điện cơ, vai trò trực tiếp của acetylcholine (ACh) tại khớp nối thần kinh – cơ là gì",
+     "options": [
+      "A. Kích thích giải phóng Ca²⁺ từ lưới cơ tương.",
+      "B. Gắn vào thụ thể trên màng cơ, làm mở kênh ion và gây khử cực màng cơ.",
+      "C. Ức chế hoạt động của neuron vận động.",
+      "D. Trực tiếp làm các sợi actin và myosin trượt lên nhau."
+     ],
+     "correct": "B. Gắn vào thụ thể trên màng cơ, làm mở kênh ion và gây khử cực màng cơ.",
+     "explain": "ACh gắn vào thụ thể trên màng cơ → mở kênh ion → khử cực màng cơ, phát sinh điện thế hoạt động. Giải phóng Ca²⁺ và trượt actin–myosin là các bước sau.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-13",
+     "num": 13,
+     "text": "Khi một người chủ động co cơ nhị đầu cánh tay, tín hiệu điện cơ (EMG) được hình thành chủ yếu do nguyên nhân nào",
+     "options": [
+      "A. Sự thay đổi điện thế màng của nhiều sợi cơ khi được kích thích và hoạt hóa.",
+      "B. Sự tăng nhiệt độ tại cơ khi vận động.",
+      "C. Sự co rút cơ học của các sợi actin và myosin.",
+      "D. Sự tăng lưu lượng máu đến cơ."
+     ],
+     "correct": "A. Sự thay đổi điện thế màng của nhiều sợi cơ khi được kích thích và hoạt hóa.",
+     "explain": "EMG ghi tổng hợp điện thế hoạt động của nhiều sợi cơ khi được thần kinh kích thích và hoạt hóa — bản chất là tín hiệu điện, không phải cơ học hay nhiệt.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-14",
+     "num": 14,
+     "text": "Phản ứng của cơ và thần kinh đối với kích thích điện. Chọn câu Đúng",
+     "options": [
+      "A. Chúng ta không thể dùng các yếu tố cơ, nhiệt, điện, hóa để kích thích cơ và thần kinh",
+      "B. Tế bào cơ và thần kinh ít nhạy cảm đối với các kích thích điện",
+      "C. Cường độ và thời gian tác động của kích thích điện là các đại lượng không đo được và không điều chỉnh được",
+      "D. Kích thích điện thường dùng là xung vuông"
+     ],
+     "correct": "D. Kích thích điện thường dùng là xung vuông",
+     "explain": "Kích thích điện thường dùng xung vuông (dễ điều chỉnh cường độ và thời gian). A, B, C sai: cơ – thần kinh rất nhạy với kích thích điện; cường độ, thời gian đo và chỉnh được.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-15",
+     "num": 15,
+     "text": "Trong điện trị liệu, dòng điện cao tần (hàng trăm kHz đến MHz) ít gây kích thích thần kinh – cơ hơn dòng điện tần số thấp vì",
+     "options": [
+      "A. Cường độ dòng điện quá nhỏ.",
+      "B. Điện trở của cơ thể bằng không.",
+      "C. Màng tế bào không kịp phân cực theo sự thay đổi quá nhanh của điện trường.",
+      "D. Dòng điện cao tần không truyền được trong mô sống."
+     ],
+     "correct": "C. Màng tế bào không kịp phân cực theo sự thay đổi quá nhanh của điện trường.",
+     "explain": "Tần số rất cao → mỗi nửa chu kỳ quá ngắn, màng tế bào không kịp phân cực theo điện trường → không gây kích thích thần kinh – cơ, chủ yếu sinh nhiệt.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-16",
+     "num": 16,
+     "text": "Phương pháp nào sử dụng dòng điện một chiều đi qua vùng cần thiết trên cơ thể, có thể làm tăng tuần hoàn máu và tăng cường hoạt động trao đổi chất",
+     "options": [
+      "A. Điện di thuốc trị liệu",
+      "B. Liệu pháp Galvani",
+      "C. Dùng dòng xung điện",
+      "D. Điện châm"
+     ],
+     "correct": "B. Liệu pháp Galvani",
+     "explain": "Liệu pháp Galvani dùng dòng điện một chiều đều đi qua vùng điều trị → giãn mạch, tăng tuần hoàn, tăng trao đổi chất. Điện di thuốc cũng dùng dòng một chiều nhưng mục đích là đưa thuốc vào.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-17",
+     "num": 17,
+     "text": "Hai bệnh nhân được sử dụng máy khử rung tim (Defibrillator). Mục đích chính của việc phóng một xung điện năng lượng lớn qua tim là",
+     "options": [
+      "A. Kích thích tim đập nhanh hơn.",
+      "B. Gây co đồng thời toàn bộ các sợi cơ tim, tạo điều kiện cho nút xoang tái lập nhịp bình thường.",
+      "C. Tăng huyết áp để duy trì tuần hoàn.",
+      "D. Làm nóng mô tim để tăng chuyển hóa."
+     ],
+     "correct": "B. Gây co đồng thời toàn bộ các sợi cơ tim, tạo điều kiện cho nút xoang tái lập nhịp bình thường.",
+     "explain": "Xung điện lớn khử cực đồng thời toàn bộ sợi cơ tim, xóa các xung hỗn loạn (rung thất) → nút xoang tái lập lại nhịp bình thường.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b3-18",
+     "num": 18,
+     "text": "Hiện tượng nguy hiểm nhất khi dòng điện xoay chiều tần số 50–60 Hz đi qua cơ thể người là",
+     "options": [
+      "A. Gây bỏng nhiệt tại vị trí tiếp xúc.",
+      "B. Gây co cứng cơ và có thể làm rung thất tim.",
+      "C. Làm tăng huyết áp đột ngột.",
+      "D. Làm đông máu trong mạch."
+     ],
+     "correct": "B. Gây co cứng cơ và có thể làm rung thất tim.",
+     "explain": "Dòng xoay chiều 50–60 Hz nằm trong dải kích thích mạnh cơ – thần kinh → co cứng cơ (không buông ra được) và dễ gây rung thất — nguy hiểm nhất.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    }
+   ]
+  },
+  {
+   "id": "hien-tuong-am",
+   "part": "ly-thuyet",
+   "label": "Bài 4",
+   "title": "Các hiện tượng âm trên cơ thể sống",
+   "short": "Hiện tượng âm",
+   "icon": "svg:sieu-am",
+   "num": 4,
+   "name": "Bài 4 · Hiện tượng âm",
+   "questions": [
+    {
+     "id": "b4-1",
+     "num": 1,
+     "text": "Sự phân biệt độ cao âm chủ yếu diễn ra ở cấu trúc nào. Chọn câu ĐÚNG",
+     "options": [
+      "A. Màng nhĩ không thể dao động khi có tần số âm kích thích",
+      "B. Khi sóng âm tác dụng lên màng nhĩ, sóng âm sẽ bị phản xạ trở lại hoàn toàn",
+      "C. Những vùng khác nhau của màng đáy ốc tai có xu hướng đáp ứng mạnh với các tần số khác nhau.",
+      "D. Những xung động thần kinh xuất hiện sẽ truyền tới cơ quan phân tích hình ảnh"
+     ],
+     "correct": "C. Những vùng khác nhau của màng đáy ốc tai có xu hướng đáp ứng mạnh với các tần số khác nhau.",
+     "explain": "Mỗi vùng của màng đáy ốc tai đáp ứng mạnh với một dải tần số khác nhau → não phân biệt được độ cao của âm. Xung thần kinh truyền tới vùng phân tích thính giác (không phải hình ảnh).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-2",
+     "num": 2,
+     "text": "Khi nghe tiếng tim bằng ống nghe, bác sĩ thực chất đang thu nhận",
+     "options": [
+      "A. Dao động điện của cơ tim truyền qua không khí.",
+      "B. Sóng siêu âm phát ra từ tim.",
+      "C. Dao động cơ học do sự đóng mở van tim và chuyển động của dòng máu gây ra.",
+      "D. Dao động nhiệt từ cơ tim."
+     ],
+     "correct": "C. Dao động cơ học do sự đóng mở van tim và chuyển động của dòng máu gây ra.",
+     "explain": "Tiếng tim là dao động cơ học do đóng – mở van tim và dòng máu chuyển động, truyền qua mô tới ống nghe.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-3",
+     "num": 3,
+     "text": "Khi nói về đặc trưng của cảm giác âm. Chọn câu ĐÚNG.",
+     "options": [
+      "A. Độ cao của âm càng lớn cho ta nghe càng to và ngược lại",
+      "B. Độ to của âm do tần số âm quyết định.",
+      "C. Âm sắc cho ta cảm giác về sắc thái riêng biệt của 2 âm có tần số khác nhau mà tai người không phân biệt được.",
+      "D. Âm sắc được đặc trưng bằng thành phần dao động điều hòa hình Sin và bằng dạng đồ thị dao động."
+     ],
+     "correct": "D. Âm sắc được đặc trưng bằng thành phần dao động điều hòa hình Sin và bằng dạng đồ thị dao động.",
+     "explain": "Âm sắc được đặc trưng bởi thành phần các dao động điều hòa hình sin (họa âm) và dạng đồ thị dao động. Độ cao do tần số, độ to do cường độ quyết định.",
+     "tip": "Tần số → độ cao · Cường độ → độ to · Đồ thị/họa âm → âm sắc.",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-4",
+     "num": 4,
+     "text": "Khi thực hiện phương pháp chẩn đoán gõ, bác sĩ dùng ngón tay tạo lực va chạm lên thành ngực, làm các mô bên dưới dao động và phát ra âm thanh. Xét về bản chất lý sinh, đặc điểm âm thanh thu được phụ thuộc chủ yếu vào yếu tố nào",
+     "options": [
+      "A. Phụ thuộc vào lực gõ của bác sĩ.",
+      "B. Độ đàn hồi, khối lượng riêng và cấu trúc của mô tham gia dao động.",
+      "C. Phụ thuộc vào độ dày của da bệnh nhân.",
+      "D. Phụ thuộc vào khoảng cách từ vị trí gõ đến tai người nghe."
+     ],
+     "correct": "B. Độ đàn hồi, khối lượng riêng và cấu trúc của mô tham gia dao động.",
+     "explain": "Âm gõ phụ thuộc tính đàn hồi, khối lượng riêng và cấu trúc của mô dao động bên dưới (phổi chứa khí gõ vang, gan đặc gõ đục).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-5",
+     "num": 5,
+     "text": "Chẩn đoán nghe. Chọn câu SAI",
+     "options": [
+      "A. Là phương pháp nghiên cứu những âm được phát ra từ tim, phổi để định bệnh.",
+      "B. Để nghe các âm phát ra từ cơ thể ta dùng ống nghe gồm 1 dây cao su mềm nối với 1 hộp cộng hưởng đặt dưới da.",
+      "C. Khi khí quản, cuống phổi bị hẹp hay chứa các dịch nhầy thì âm phổi sẽ thay đổi.",
+      "D. Âm phát ra ở tim thay đổi có thể chẩn đoán tình trạng các van tim, vận tốc của máu,..."
+     ],
+     "correct": "B. Để nghe các âm phát ra từ cơ thể ta dùng ống nghe gồm 1 dây cao su mềm nối với 1 hộp cộng hưởng đặt dưới da.",
+     "explain": "Hộp cộng hưởng (mặt nghe) của ống nghe được đặt áp TRÊN da, không phải \"dưới da\" → B sai.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-6",
+     "num": 6,
+     "text": "Khi nghe phổi bằng ống nghe, bác sĩ phát hiện âm phổi thay đổi ở một vùng phổi có hiện tượng ứ dịch. Nguyên nhân lý sinh nào giải thích phù hợp nhất hiện tượng này",
+     "options": [
+      "A. Dịch làm thay đổi tính đàn hồi và mật độ của môi trường truyền âm, từ đó làm biến đổi sự lan truyền và đặc tính âm nghe được.",
+      "B. Dịch làm tăng tần số dao động của không khí trong phế quản lên trên 20.000 Hz.",
+      "C. Dịch làm vận tốc truyền âm trong mọi môi trường giảm về 0.",
+      "D. Dịch chỉ làm thay đổi biên độ âm, không ảnh hưởng đến sự truyền âm."
+     ],
+     "correct": "A. Dịch làm thay đổi tính đàn hồi và mật độ của môi trường truyền âm, từ đó làm biến đổi sự lan truyền và đặc tính âm nghe được.",
+     "explain": "Dịch làm thay đổi tính đàn hồi và mật độ của môi trường truyền âm → sự lan truyền và đặc tính âm thay đổi → nghe thấy âm phổi bất thường.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-7",
+     "num": 7,
+     "text": "Khi chiếu sóng siêu âm lên mô sinh học, ở cường độ nhỏ và vừa, hiện tượng nào sau đây giải thích phù hợp nhất tác dụng làm tăng tính thấm của màng tế bào",
+     "options": [
+      "A. Sóng siêu âm gây rách màng tế bào, tạo các vi lỗ lớn và phá hủy cấu trúc nhân.",
+      "B. Sóng siêu âm làm tăng tính thấm màng tế bào và thúc đẩy sự dịch chuyển các chất trong bào tương.",
+      "C. Sóng siêu âm gây hoại tử tế bào do tăng nhiệt độ mô quá mức.",
+      "D. Sóng siêu âm làm biến dạng nhân tế bào và phá hủy tế bào máu."
+     ],
+     "correct": "B. Sóng siêu âm làm tăng tính thấm màng tế bào và thúc đẩy sự dịch chuyển các chất trong bào tương.",
+     "explain": "Ở cường độ nhỏ – vừa, siêu âm gây vi xoa bóp tế bào → tăng tính thấm màng, thúc đẩy dịch chuyển các chất trong bào tương; không phá hủy tế bào.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-8",
+     "num": 8,
+     "text": "Trong phương pháp siêu âm truyền qua, đầu thu đặt ở vị trí nào so với đầu phát",
+     "options": [
+      "A. Cùng phía với đầu phát",
+      "B. Vuông góc với đầu phát",
+      "C. Ở 2 phía đối diện nhau của vùng khảo sát",
+      "D. Trùng với vị trí nguồn phát"
+     ],
+     "correct": "C. Ở 2 phía đối diện nhau của vùng khảo sát",
+     "explain": "Siêu âm truyền qua: đầu phát và đầu thu đặt ở hai phía đối diện của vùng khảo sát, thu phần sóng truyền xuyên qua.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-9",
+     "num": 9,
+     "text": "Trong phương pháp siêu âm phản xạ, cơ sở để tạo ảnh là",
+     "options": [
+      "A. Sự hấp thụ hoàn toàn sóng siêu âm của mô",
+      "B. Sự phản xạ sóng siêu âm tại ranh giới các mô có trở kháng âm khác nhau",
+      "C. Sự phát quang của mô dưới tác dụng siêu âm",
+      "D. Sự thay đổi màu sắc của mô khi có sóng siêu âm"
+     ],
+     "correct": "B. Sự phản xạ sóng siêu âm tại ranh giới các mô có trở kháng âm khác nhau",
+     "explain": "Sóng siêu âm phản xạ tại ranh giới các mô có trở kháng âm khác nhau; máy thu sóng phản xạ (echo) để dựng ảnh.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-10",
+     "num": 10,
+     "text": "Ưu điểm nổi bật của phương pháp siêu âm phản xạ so với truyền qua là:",
+     "options": [
+      "A. Không cần môi trường truyền âm",
+      "B. Cho hình ảnh chi tiết vị trí và cấu trúc cơ quan",
+      "C. Chỉ sử dụng được với xương",
+      "D. Không phụ thuộc sự khác biệt mô học"
+     ],
+     "correct": "B. Cho hình ảnh chi tiết vị trí và cấu trúc cơ quan",
+     "explain": "Từ thời gian sóng đi – về, siêu âm phản xạ xác định được độ sâu từng mặt phân cách → cho ảnh chi tiết vị trí và cấu trúc cơ quan.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-11",
+     "num": 11,
+     "text": "Nguyên lý hoạt động của đầu dò phát ra sóng siêu âm trong chẩn đoán hình ảnh. Chọn câu SAI",
+     "options": [
+      "A. Hiện nay dùng gốm áp điện có hệ số áp điện cao hơn thạch anh nhiều lần",
+      "B. Hiệu ứng áp điện 2 chiều: Đầu dò chỉ có chức năng phát hoặc thu",
+      "C. Khi nối tinh thể thạch anh hoặc gốm áp điện vào dòng điện xoay chiều thì chúng rung lên phát ra sóng siêu âm truyền qua mô",
+      "D. Khi gặp mặt phân cách, sóng âm phản xạ quay về đập vào 2 mặt thạch anh tạo nên dòng điện truyền tín hiệu về máy tính"
+     ],
+     "correct": "B. Hiệu ứng áp điện 2 chiều: Đầu dò chỉ có chức năng phát hoặc thu",
+     "explain": "Hiệu ứng áp điện hai chiều: cùng một đầu dò vừa PHÁT (điện → dao động) vừa THU (dao động → điện). Nói \"chỉ phát hoặc thu\" là sai.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-12",
+     "num": 12,
+     "text": "Siêu âm chẩn đoán hình ảnh 3D. Chọn câu ĐÚNG",
+     "options": [
+      "A. Cho hình ảnh mặt cắt của đối tượng nghiên cứu",
+      "B. Lớp cắt bằng siêu âm thẳng góc với hướng đi của chùm siêu âm",
+      "C. Sử dụng các tiến bộ của tin học trong tái tạo hình ảnh không gian ba chiều",
+      "D. Trong đó có 1 chiều chỉ thời gian"
+     ],
+     "correct": "C. Sử dụng các tiến bộ của tin học trong tái tạo hình ảnh không gian ba chiều",
+     "explain": "Siêu âm 3D dùng máy tính tái tạo hình ảnh không gian ba chiều từ nhiều lớp cắt. A, B là đặc điểm của ảnh cắt lớp 2D.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-13",
+     "num": 13,
+     "text": "Sắp xếp theo thứ tự tăng dần của tốc độ truyền sóng âm trong môi trường sinh học",
+     "options": [
+      "A. Cơ, xương, mô mềm và mỡ, tạng rỗng",
+      "B. Tạng rỗng, mô mềm và mỡ, cơ, xương",
+      "C. Mô mềm và mỡ, tạng rỗng, xương, cơ",
+      "D. Xương, cơ, tạng rỗng, mô mềm và mỡ"
+     ],
+     "correct": "B. Tạng rỗng, mô mềm và mỡ, cơ, xương",
+     "explain": "Vận tốc âm tăng theo độ cứng, độ đặc của môi trường: khí trong tạng rỗng chậm nhất → mô mềm và mỡ → cơ → xương nhanh nhất.",
+     "tip": "Khí < Mỡ, mô mềm < Cơ < Xương.",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-14",
+     "num": 14,
+     "text": "Các kiểu siêu âm Doppler. Chọn câu ĐÚNG",
+     "options": [
+      "A. Siêu âm Doppler liên tục: Phương pháp này không thể nghiên cứu được dòng chảy với tốc độ cao.",
+      "B. Siêu âm Doppler xung: Phương pháp này khó nhận thấy mạch máu và vị trí cần khảo sát.",
+      "C. Siêu âm Doppler màu: Thu tín hiệu xung được mã hóa dưới dạng màu",
+      "D. Siêu âm Doppler năng lượng: Ứng dụng chủ yếu trong thăm khám các mạch máu lớn, có tốc độ chảy thấp."
+     ],
+     "correct": "C. Siêu âm Doppler màu: Thu tín hiệu xung được mã hóa dưới dạng màu",
+     "explain": "Doppler màu mã hóa tín hiệu xung thành màu (thường đỏ: về phía đầu dò, xanh: ra xa). A sai vì Doppler liên tục đo được dòng nhanh; B sai vì Doppler xung định vị được vị trí; D sai vì Doppler năng lượng dùng cho mạch nhỏ, dòng chậm.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-15",
+     "num": 15,
+     "text": "Hiện tượng vật lý nào là cơ sở tạo ảnh trong siêu âm chẩn đoán",
+     "options": [
+      "A. Khúc xạ hoàn toàn của sóng âm.",
+      "B. Phản xạ sóng siêu âm tại mặt phân cách giữa các mô có trở kháng âm khác nhau.",
+      "C. Nhiễu xạ của sóng âm trong không khí.",
+      "D. Hiệu ứng quang điện."
+     ],
+     "correct": "B. Phản xạ sóng siêu âm tại mặt phân cách giữa các mô có trở kháng âm khác nhau.",
+     "explain": "Siêu âm chẩn đoán tạo ảnh từ sóng phản xạ tại mặt phân cách giữa các mô có trở kháng âm khác nhau.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-16",
+     "num": 16,
+     "text": "Trong siêu âm Doppler, khi dòng máu di chuyển về phía đầu dò thì tần số sóng phản xạ thu được sẽ",
+     "options": [
+      "A. Giảm do bước sóng tăng.",
+      "B. Không thay đổi.",
+      "C. Tăng do hiệu ứng Doppler.",
+      "D. Bằng một nửa tần số phát."
+     ],
+     "correct": "C. Tăng do hiệu ứng Doppler.",
+     "explain": "Dòng máu (vật phản xạ) tiến lại gần đầu dò → tần số thu được tăng (hiệu ứng Doppler); ra xa thì giảm.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-17",
+     "num": 17,
+     "text": "Khác với siêu âm chẩn đoán, tác dụng điều trị của siêu âm trị liệu chủ yếu dựa trên",
+     "options": [
+      "A. Hiện tượng phản xạ sóng âm tạo hình ảnh.",
+      "B. Khả năng ion hóa mô sinh học.",
+      "C. Hiệu ứng nhiệt và vi xoa bóp cơ học do sóng siêu âm gây ra trong mô.",
+      "D. Tạo dòng điện kích thích thần kinh."
+     ],
+     "correct": "C. Hiệu ứng nhiệt và vi xoa bóp cơ học do sóng siêu âm gây ra trong mô.",
+     "explain": "Siêu âm trị liệu tác dụng nhờ hiệu ứng nhiệt và vi xoa bóp cơ học trong mô. Siêu âm không ion hóa mô, không tạo dòng điện.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-18",
+     "num": 18,
+     "text": "Trong y học, hiệu ứng nhiệt của siêu âm thường được ứng dụng để",
+     "options": [
+      "A. Chụp X-quang",
+      "B. Làm nóng sâu mô điều trị vật lý trị liệu",
+      "C. Đo huyết áp",
+      "D. Khử khuẩn bằng tia cực tím"
+     ],
+     "correct": "B. Làm nóng sâu mô điều trị vật lý trị liệu",
+     "explain": "Hiệu ứng nhiệt của siêu âm dùng để làm nóng sâu mô trong vật lý trị liệu (giảm đau, giãn cơ, tăng tuần hoàn).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-19",
+     "num": 19,
+     "text": "Đặc điểm nào sau đây phân biệt đúng bốn kiểu hiển thị siêu âm A, B, TM và TR",
+     "options": [
+      "A. A-mode biểu diễn bằng điểm sáng; B-mode bằng đỉnh tín hiệu; TM bằng hình ảnh 2D; TR bằng đường cong.",
+      "B. A-mode biểu diễn biên độ tín hiệu theo độ sâu; B mode biểu diễn bằng độ sáng; TM biểu diễn chuyển động theo thời gian; TR hiển thị hình ảnh liên tục theo thời gian.",
+      "C. A-mode và B-mode đều chỉ dùng để khảo sát chuyển động; TM và TR chỉ dùng để đo độ sâu.",
+      "D. Cả bốn kiểu đều tạo ra hình ảnh 2D giống nhau nhưng khác độ sáng."
+     ],
+     "correct": "B. A-mode biểu diễn biên độ tín hiệu theo độ sâu; B mode biểu diễn bằng độ sáng; TM biểu diễn chuyển động theo thời gian; TR hiển thị hình ảnh liên tục theo thời gian.",
+     "explain": "A-mode: biên độ tín hiệu theo độ sâu; B-mode: điểm sáng (độ sáng); TM: chuyển động theo thời gian; TR: hình ảnh liên tục theo thời gian thực.",
+     "tip": "A – Amplitude (biên độ) · B – Brightness (độ sáng) · TM – Time-Motion · TR – Real-time.",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b4-20",
+     "num": 20,
+     "text": "Một máy siêu âm hiển thị liên tục nhiều ảnh B-mode với tốc độ cao, giúp người quan sát thấy tim đang đập và các cấu trúc đang chuyển động. Đây là đặc trưng của:",
+     "options": [
+      "A. A-mode",
+      "B. B-mode tĩnh",
+      "C. TM/M-mode",
+      "D. TR (Real-time)"
+     ],
+     "correct": "D. TR (Real-time)",
+     "explain": "Nhiều ảnh B-mode nối tiếp ở tốc độ cao → thấy cấu trúc chuyển động như phim = siêu âm thời gian thực TR (Real-time).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    }
+   ]
+  },
+  {
+   "id": "anh-sang-quang-hoc",
+   "part": "ly-thuyet",
+   "label": "Bài 5",
+   "title": "Ánh sáng và tác dụng quang học trên cơ thể sống",
+   "short": "Ánh sáng – Quang học",
+   "icon": "svg:laser",
+   "num": 5,
+   "name": "Bài 5 · Ánh sáng – Quang học",
+   "questions": [
+    {
+     "id": "b5-1",
+     "num": 1,
+     "text": "Định nghĩa Laser: Bản chất của quá trình phát Laser dựa trên hiện tượng nào sau đây",
+     "options": [
+      "A. Phát xạ tự phát của các nguyên tử khi chuyển từ mức năng lượng cao xuống mức năng lượng thấp.",
+      "B. Hấp thụ photon làm nguyên tử chuyển lên mức năng lượng cao hơn.",
+      "C. Phát xạ kích thích, tạo ra các photon có đặc tính phù hợp với photon kích thích.",
+      "D. Sự ion hóa môi trường bằng năng lượng ánh sáng."
+     ],
+     "correct": "C. Phát xạ kích thích, tạo ra các photon có đặc tính phù hợp với photon kích thích.",
+     "explain": "LASER = khuếch đại ánh sáng bằng phát xạ kích thích (Light Amplification by Stimulated Emission of Radiation); photon sinh ra giống photon kích thích.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-2",
+     "num": 2,
+     "text": "Bản chất phát Laser: Trong quá trình phát Laser, một photon tới tương tác với nguyên tử đang ở trạng thái kích thích, làm nguyên tử chuyển về trạng thái năng lượng thấp hơn và phát ra photon mới. Đặc điểm nào giúp quá trình này tạo nên chùm Laser có tính kết hợp cao",
+     "options": [
+      "A. Photon phát ra có năng lượng bất kỳ, phụ thuộc hoàn toàn vào môi trường truyền.",
+      "B. Photon phát ra có hướng ngẫu nhiên và không liên hệ với photon tới.",
+      "C. Photon phát ra có cùng tần số, pha và hướng truyền phù hợp với photon kích thích.",
+      "D. Photon phát ra có bước sóng dài hơn photon kích thích do mất năng lượng trong môi trường."
+     ],
+     "correct": "C. Photon phát ra có cùng tần số, pha và hướng truyền phù hợp với photon kích thích.",
+     "explain": "Photon do phát xạ kích thích sinh ra giống hệt photon tới: cùng tần số, cùng pha, cùng hướng → chùm tia có tính kết hợp cao.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-3",
+     "num": 3,
+     "text": "Cấu tạo máy phát Laser: Bộ phận nào trong máy phát Laser có vai trò cung cấp môi trường để tạo ra sự khuếch đại ánh sáng",
+     "options": [
+      "A. Nguồn cung cấp năng lượng.",
+      "B. Môi trường hoạt tính.",
+      "C. Hệ thống làm mát.",
+      "D. Bộ điều khiển thời gian."
+     ],
+     "correct": "B. Môi trường hoạt tính.",
+     "explain": "Môi trường hoạt tính (khí, rắn, lỏng, bán dẫn) là nơi xảy ra phát xạ kích thích, khuếch đại ánh sáng. Nguồn năng lượng chỉ để \"bơm\" kích thích.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-4",
+     "num": 4,
+     "text": "Cấu tạo và nguyên lý hoạt động máy Laser: Trong máy phát Laser, hệ thống cộng hưởng quang học gồm hai gương đặt ở hai đầu môi trường hoạt tính có vai trò quan trọng nhất là:",
+     "options": [
+      "A. Duy trì ánh sáng qua môi trường hoạt tính nhiều lần, tạo điều kiện khuếch đại ánh sáng nhờ phát xạ kích thích.",
+      "B. Chuyển toàn bộ năng lượng điện thành nhiệt để làm nóng môi trường hoạt tính.",
+      "C. Làm giảm số photon trong buồng cộng hưởng nhằm hạn chế phát xạ tự phát.",
+      "D. Thay đổi bước sóng của photon sau mỗi lần phản xạ để tạo phổ rộng."
+     ],
+     "correct": "A. Duy trì ánh sáng qua môi trường hoạt tính nhiều lần, tạo điều kiện khuếch đại ánh sáng nhờ phát xạ kích thích.",
+     "explain": "Hai gương của hệ cộng hưởng phản xạ ánh sáng qua lại nhiều lần trong môi trường hoạt tính → photon được khuếch đại liên tục nhờ phát xạ kích thích.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-5",
+     "num": 5,
+     "text": "Phân loại Laser: Laser bán dẫn thường được sử dụng trong các thiết bị y tế công suất thấp vì có ưu điểm nào sau đây",
+     "options": [
+      "A. Có kích thước nhỏ, hiệu suất cao và dễ tích hợp vào thiết bị.",
+      "B. Luôn phát ra ánh sáng trắng.",
+      "C. Không cần nguồn điện để hoạt động.",
+      "D. Chỉ hoạt động được trong môi trường chân không."
+     ],
+     "correct": "A. Có kích thước nhỏ, hiệu suất cao và dễ tích hợp vào thiết bị.",
+     "explain": "Laser bán dẫn nhỏ gọn, hiệu suất cao, dễ tích hợp vào thiết bị → phù hợp với máy y tế công suất thấp.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-6",
+     "num": 6,
+     "text": "Phân loại Laser theo môi trường hoạt tính: Một thiết bị Laser sử dụng vật liệu bán dẫn làm môi trường hoạt tính, có kích thước nhỏ, dễ tích hợp vào đầu dò điều trị và có thể hoạt động ở vùng bước sóng hồng ngoại. Thiết bị này thuộc loại",
+     "options": [
+      "A. Laser khí.",
+      "B. Laser chất lỏng.",
+      "C. Laser trạng thái rắn sử dụng tinh thể cách điện.",
+      "D. Laser bán dẫn."
+     ],
+     "correct": "D. Laser bán dẫn.",
+     "explain": "Môi trường hoạt tính là vật liệu bán dẫn → laser bán dẫn (laser diode), thường phát ở vùng đỏ – hồng ngoại.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-7",
+     "num": 7,
+     "text": "Tính chất cơ bản của Laser: Một chùm Laser truyền đi xa nhưng đường kính chùm tia tăng rất ít theo khoảng cách. Hiện tượng: này thể hiện tính chất nào của Laser",
+     "options": [
+      "A. Tính đơn sắc cao.",
+      "B. Tính kết hợp cao.",
+      "C. Cường độ lớn.",
+      "D. Độ định hướng cao."
+     ],
+     "correct": "D. Độ định hướng cao.",
+     "explain": "Đường kính chùm tăng rất ít theo khoảng cách = góc mở chùm tia rất nhỏ → độ định hướng cao.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-8",
+     "num": 8,
+     "text": "Ý nghĩa của tính đơn sắc trong ứng dụng y học: Trong một kỹ thuật quang học dùng để khảo sát sự hấp thụ ánh sáng của mô, việc sử dụng nguồn Laser có dải bước sóng hẹp mang lại lợi ích nào",
+     "options": [
+      "A. Giúp xác định và kiểm soát bước sóng tác động, thuận lợi khi nghiên cứu sự hấp thụ đặc trưng của mô.",
+      "B. Làm cho photon không còn bị tán xạ khi truyền qua mô.",
+      "C. Giúp năng lượng ánh sáng được hấp thụ đồng đều bởi mọi thành phần của mô.",
+      "D. Làm cho độ xuyên sâu của ánh sáng không phụ thuộc đặc tính mô."
+     ],
+     "correct": "A. Giúp xác định và kiểm soát bước sóng tác động, thuận lợi khi nghiên cứu sự hấp thụ đặc trưng của mô.",
+     "explain": "Laser đơn sắc có bước sóng xác định → kiểm soát được bước sóng tác động, thuận lợi khi khảo sát sự hấp thụ đặc trưng của mô.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-9",
+     "num": 9,
+     "text": "Độ định hướng và tính kết hợp của Laser: Một chùm Laser có đường kính tăng rất ít khi truyền trên khoảng cách dài. Trong khi đó, khi sử dụng Laser trong phép đo giao thoa, người ta cần các sóng có quan hệ pha ổn định. Hai đặc điểm trên lần lượt liên quan chủ yếu đến:",
+     "options": [
+      "A. Tính đơn sắc và cường độ.",
+      "B. Độ định hướng và tính kết hợp.",
+      "C. Cường độ và tính đơn sắc.",
+      "D. Tính kết hợp và độ định hướng."
+     ],
+     "correct": "B. Độ định hướng và tính kết hợp.",
+     "explain": "Chùm ít loe khi đi xa → độ định hướng; quan hệ pha ổn định để giao thoa → tính kết hợp. Đúng theo thứ tự \"lần lượt\".",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-10",
+     "num": 10,
+     "text": "Khả năng chiếu đi rất xa của tia Laser là do tính chất",
+     "options": [
+      "A. Độ định hướng cao",
+      "B. Độ đơn sắc cao",
+      "C. Bước sóng Laser phát ra lớn",
+      "D. Công suất tia Laser lớn"
+     ],
+     "correct": "A. Độ định hướng cao",
+     "explain": "Chiếu được rất xa vì chùm tia gần như song song, ít phân kỳ → độ định hướng cao.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-11",
+     "num": 11,
+     "text": "Tính đơn sắc của Laser: Tính đơn sắc cao của Laser có ý nghĩa quan trọng trong các ứng dụng quang học vì:",
+     "options": [
+      "A. Giúp chùm tia truyền đi mà không bị hấp thụ.",
+      "B. Giúp ánh sáng có một bước sóng xác định hoặc dải bước sóng rất hẹp, thuận lợi cho các phép đo chính xác.",
+      "C. Làm cho Laser không gây tác động lên vật chất.",
+      "D. Làm tăng vận tốc truyền ánh sáng trong môi trường."
+     ],
+     "correct": "B. Giúp ánh sáng có một bước sóng xác định hoặc dải bước sóng rất hẹp, thuận lợi cho các phép đo chính xác.",
+     "explain": "Tính đơn sắc: ánh sáng có một bước sóng xác định hoặc dải bước sóng rất hẹp → thuận lợi cho các phép đo chính xác.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-12",
+     "num": 12,
+     "text": "Tính kết hợp của Laser: Trong thí nghiệm giao thoa, Laser được sử dụng thay cho nguồn sáng thông thường chủ yếu vì:",
+     "options": [
+      "A. Laser có bước sóng luôn lớn hơn ánh sáng thông thường.",
+      "B. Laser có cường độ thấp nên không làm ảnh hưởng đến hệ đo.",
+      "C. Laser có tính kết hợp cao, giúp tạo hình ảnh giao thoa ổn định và rõ ràng.",
+      "D. Laser không bị phản xạ khi gặp bề mặt vật chất."
+     ],
+     "correct": "C. Laser có tính kết hợp cao, giúp tạo hình ảnh giao thoa ổn định và rõ ràng.",
+     "explain": "Giao thoa cần sóng kết hợp (cùng tần số, độ lệch pha không đổi). Laser có tính kết hợp cao nên vân giao thoa ổn định, rõ nét.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-13",
+     "num": 13,
+     "text": "Tương tác Laser vào mô. Chọn câu ĐÚNG",
+     "options": [
+      "A. Vùng da càng dày, sự hấp thụ tia Laser càng mạnh, độ truyền qua càng yếu",
+      "B. Vùng da càng mỏng, sự hấp thụ tia Laser càng mạnh, độ truyền qua càng yếu",
+      "C. Bước sóng Laser càng lớn, độ xuyên sâu càng mạnh",
+      "D. Câu A,C Đúng"
+     ],
+     "correct": "C. Bước sóng Laser càng lớn, độ xuyên sâu càng mạnh",
+     "explain": "Trong vùng đỏ – hồng ngoại gần, bước sóng càng dài thì ánh sáng càng ít bị mô hấp thụ và tán xạ → xuyên sâu hơn. Tài liệu chọn C (không tính ý A là đúng nên D sai).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-14",
+     "num": 14,
+     "text": "Các hiệu ứng khi Laser tác dụng lên mô sống: Khi mô sinh học hấp thụ năng lượng Laser đủ lớn, nhiệt độ mô tăng lên và có thể gây đông protein, tổn thương hoặc phá hủy mô. Đây là hiệu ứng nào",
+     "options": [
+      "A. Hiệu ứng quang hóa.",
+      "B. Hiệu ứng nhiệt.",
+      "C. Hiệu ứng quang điện ngoài.",
+      "D. Hiệu ứng phát quang."
+     ],
+     "correct": "B. Hiệu ứng nhiệt.",
+     "explain": "Năng lượng laser bị hấp thụ làm nhiệt độ mô tăng → đông protein, tổn thương hoặc phá hủy mô = hiệu ứng nhiệt.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-15",
+     "num": 15,
+     "text": "Hiệu ứng Laser trên mô sống: Laser công suất thấp được sử dụng trong vật lý trị liệu nhằm hỗ trợ giảm đau, chống viêm và thúc đẩy quá trình phục hồi mô. Cơ chế tác động chủ yếu được đề cập trong ứng dụng này là:",
+     "options": [
+      "A. Tác động kích thích sinh học lên tế bào và mô.",
+      "B. Làm phá hủy hoàn toàn tế bào tại vùng chiếu.",
+      "C. Làm tăng nhiệt độ mô đến mức hóa hơi.",
+      "D. Tạo ion hóa mạnh trong mô sinh học."
+     ],
+     "correct": "A. Tác động kích thích sinh học lên tế bào và mô.",
+     "explain": "Laser công suất thấp gây hiệu ứng kích thích sinh học: giảm đau, chống viêm, thúc đẩy phục hồi mô — không phá hủy hay hóa hơi mô.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-16",
+     "num": 16,
+     "text": "Trong cùng điều kiện bước sóng, thời gian chiếu và diện tích chiếu, khi tăng mật độ công suất Laser, thứ tự hiệu ứng là",
+     "options": [
+      "A. Hiệu ứng quang đông, bay hơi tổ chức, bóc lớp, kích thích sinh học",
+      "B. Hiệu ứng kích thích sinh học, quang đông, bay hơi tổ chức, bóc lớp",
+      "C. Hiệu ứng bay hơi tổ chức, bóc lớp, quang đông, kích thích sinh học",
+      "D. Hiệu ứng bóc lớp, kích thích sinh học, quang đông, bay hơi tổ chức"
+     ],
+     "correct": "B. Hiệu ứng kích thích sinh học, quang đông, bay hơi tổ chức, bóc lớp",
+     "explain": "Tăng dần mật độ công suất: kích thích sinh học (thấp nhất) → quang đông → bay hơi tổ chức → bóc lớp (cao nhất).",
+     "tip": "Kích – Đông – Bay – Bóc.",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-17",
+     "num": 17,
+     "text": "Hiệu ứng quang sinh trong phục hồi chức năng: Trong điều trị bằng Laser công suất thấp, mục tiêu là điều biến hoạt động sinh học của tế bào thay vì tạo tổn thương nhiệt. Cơ chế phù hợp nhất với mục tiêu này là:",
+     "options": [
+      "A. Tạo nhiệt đủ cao để làm biến tính protein tại vùng chiếu.",
+      "B. Tạo áp lực cơ học làm phá vỡ màng tế bào.",
+      "C. Làm hóa hơi nước trong mô để loại bỏ tế bào tổn thương.",
+      "D. Photon được hấp thụ bởi các thành phần tế bào, tác động đến các quá trình sinh hóa và tín hiệu tế bào."
+     ],
+     "correct": "D. Photon được hấp thụ bởi các thành phần tế bào, tác động đến các quá trình sinh hóa và tín hiệu tế bào.",
+     "explain": "Laser công suất thấp: photon được các thành phần tế bào hấp thụ → điều biến các quá trình sinh hóa, tín hiệu tế bào mà không gây tổn thương nhiệt.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-18",
+     "num": 18,
+     "text": "Để thay đổi phương truyền tia Laser ta có thể sử dụng",
+     "options": [
+      "A. Gương phản xạ toàn phần, lăng kính",
+      "B. Bộ phận rải tia, sợi quang, khớp quang cơ",
+      "C. Không thể thay đổi phương truyền tia Laser",
+      "D. Câu A, B đúng"
+     ],
+     "correct": "D. Câu A, B đúng",
+     "explain": "Đổi phương truyền tia laser được bằng gương phản xạ toàn phần, lăng kính (A) và bằng bộ phận rải tia, sợi quang, khớp quang cơ (B) → chọn D.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-19",
+     "num": 19,
+     "text": "Các phương pháp chiếu Laser điều trị tác động lên cơ thể gồm",
+     "options": [
+      "A. Chiếu điểm, chiếu chùm.",
+      "B. Chiếu điểm, chiếu chùm, nội tĩnh mạch.",
+      "C. Có thể chiếu bất cứ nơi nào trên cơ thể sống",
+      "D. Chiếu huyệt, chiếu vùng"
+     ],
+     "correct": "B. Chiếu điểm, chiếu chùm, nội tĩnh mạch.",
+     "explain": "Các phương pháp chiếu laser điều trị gồm: chiếu điểm, chiếu chùm (chiếu vùng) và chiếu laser nội tĩnh mạch.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-20",
+     "num": 20,
+     "text": "Phương pháp chiếu Laser. Chọn câu SAI",
+     "options": [
+      "A. Laser nội tĩnh mạch: Laser được truyền vào trong tĩnh mạch máu giúp tăng cường tuần hoàn máu",
+      "B. Laser châm cứu: Dùng 1 dây quang dẫn truyền tia Laser chiếu vào huyệt",
+      "C. Laser trị liệu: Chiếu Laser vào vùng cần điều trị",
+      "D. Không thể chiếu cùng lúc 2 Laser có 2 bước sóng khác nhau"
+     ],
+     "correct": "D. Không thể chiếu cùng lúc 2 Laser có 2 bước sóng khác nhau",
+     "explain": "Có thể chiếu cùng lúc 2 laser có 2 bước sóng khác nhau (hiệu ứng hai bước sóng) → D sai.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-21",
+     "num": 21,
+     "text": "Yếu tố nào có ảnh hưởng chủ yếu đến độ xuyên sâu của tia Laser trong mô sinh học",
+     "options": [
+      "A. Kích thước đầu phát Laser.",
+      "B. Bước sóng của Laser và đặc tính hấp thụ của mô.",
+      "C. Thời gian chiếu Laser.",
+      "D. Công suất phát của Laser."
+     ],
+     "correct": "B. Bước sóng của Laser và đặc tính hấp thụ của mô.",
+     "explain": "Độ xuyên sâu do bước sóng của laser và đặc tính hấp thụ của mô quyết định; công suất, thời gian chỉ ảnh hưởng liều.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-22",
+     "num": 22,
+     "text": "Hiệu quả cầm máu khi sử dụng laser trong phẫu thuật chủ yếu do",
+     "options": [
+      "A. Sóng laser tạo áp lực cơ học ép kín mạch máu.",
+      "B. Năng lượng laser gây đông protein và hàn kín các mạch máu nhỏ.",
+      "C. Laser làm giảm huyết áp tại vùng chiếu.",
+      "D. Laser làm tăng độ nhớt của máu."
+     ],
+     "correct": "B. Năng lượng laser gây đông protein và hàn kín các mạch máu nhỏ.",
+     "explain": "Nhiệt của laser làm đông protein và hàn kín các mạch máu nhỏ ngay khi cắt → cầm máu tốt.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-23",
+     "num": 23,
+     "text": "Ứng dụng hiệu ứng hai bước sóng trong điều trị Laser: Một thiết bị điều trị sử dụng đồng thời hai bước sóng Laser khác nhau nhằm tác động lên mô. Nhận định nào phù hợp nhất về cơ sở vật lý của phương pháp này",
+     "options": [
+      "A. Khi hai bước sóng được chiếu đồng thời, năng lượng photon tự động cộng lại thành photon có bước sóng mới.",
+      "B. Hai bước sóng khác nhau luôn tạo ra hiệu ứng sinh học mạnh hơn một bước sóng, bất kể thông số chiếu.",
+      "C. Mỗi bước sóng có đặc tính hấp thụ và phân bố trong mô khác nhau, nên có thể khai thác các tác động khác nhau khi phối hợp.",
+      "D. Hai bước sóng khác nhau sẽ triệt tiêu sự tán xạ ánh sáng trong mô."
+     ],
+     "correct": "C. Mỗi bước sóng có đặc tính hấp thụ và phân bố trong mô khác nhau, nên có thể khai thác các tác động khác nhau khi phối hợp.",
+     "explain": "Mỗi bước sóng có đặc tính hấp thụ và phân bố trong mô khác nhau (độ sâu khác nhau) → phối hợp để khai thác nhiều tác động. Photon không cộng lại thành bước sóng mới.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-24",
+     "num": 24,
+     "text": "Ứng dụng Laser trong y học: Laser công suất cao được sử dụng trong phẫu thuật vì khả năng tập trung năng lượng vào vùng mô nhỏ. Tác dụng nào có thể xảy ra khi mật độ năng lượng đủ lớn",
+     "options": [
+      "A. Chỉ làm thay đổi điện thế màng tế bào nhưng không gây biến đổi mô.",
+      "B. Làm tăng khả năng khuếch tán ánh sáng trong mô.",
+      "C. Có thể gây cắt, đốt, đông mô hoặc hóa hơi mô tùy thông số Laser.",
+      "D. Luôn kích thích tế bào tăng sinh mà không gây tổn thương."
+     ],
+     "correct": "C. Có thể gây cắt, đốt, đông mô hoặc hóa hơi mô tùy thông số Laser.",
+     "explain": "Laser công suất cao tập trung mật độ năng lượng lớn → có thể cắt, đốt, đông mô hoặc hóa hơi mô tùy thông số.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-25",
+     "num": 25,
+     "text": "Ứng dụng Laser trong y học: Trong kỹ thuật chiếu Laser ngoài, người ta có thể sử dụng đầu mở rộng tia để chiếu chùm Laser lên một vùng tổn thương rộng thay vì tập trung vào một điểm nhỏ. Mục đích của kỹ thuật này là:",
+     "options": [
+      "A. Tăng diện tích phân bố năng lượng trên vùng điều trị.",
+      "B. Làm tăng bước sóng của Laser.",
+      "C. Tăng độ đơn sắc của chùm Laser.",
+      "D. Chuyển Laser thành ánh sáng trắng."
+     ],
+     "correct": "A. Tăng diện tích phân bố năng lượng trên vùng điều trị.",
+     "explain": "Đầu mở rộng tia trải năng lượng trên diện tích lớn → chiếu được cả vùng tổn thương rộng. Bước sóng và độ đơn sắc không đổi.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-26",
+     "num": 26,
+     "text": "Sự hấp thụ và tán xạ Laser trong mô sống: Laser được chiếu vào da để điều trị một vùng tổn thương. Trong quá trình truyền qua mô, photon vừa có thể bị hấp thụ bởi các thành phần mô, vừa có thể bị tán xạ. Hệ quả nào phù hợp nhất",
+     "options": [
+      "A. Photon bị tán xạ vẫn giữ nguyên hướng truyền ban đầu nên không ảnh hưởng đến phân bố năng lượng.",
+      "B. Sự hấp thụ chỉ xảy ra tại bề mặt da, còn photon bên trong mô không bị hấp thụ.",
+      "C. Tán xạ làm tăng tổng năng lượng phát ra từ nguồn Laser khi photon truyền qua mô.",
+      "D. Sự hấp thụ làm giảm năng lượng ánh sáng còn lại, trong khi tán xạ làm thay đổi hướng truyền và phân bố ánh sáng trong mô."
+     ],
+     "correct": "D. Sự hấp thụ làm giảm năng lượng ánh sáng còn lại, trong khi tán xạ làm thay đổi hướng truyền và phân bố ánh sáng trong mô.",
+     "explain": "Hấp thụ làm năng lượng ánh sáng còn lại giảm dần theo độ sâu; tán xạ làm đổi hướng truyền → phân bố ánh sáng trong mô thay đổi.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-27",
+     "num": 27,
+     "text": "Lựa chọn thông số Laser trong phục hồi chức năng: Khi lựa chọn thông số chiếu Laser cho một vùng mô cần điều trị, kỹ thuật viên nhận thấy cùng một công suất nhưng thay đổi diện tích chiếu hoặc thời gian chiếu sẽ làm thay đổi liều năng lượng nhận được. Nhận định nào phù hợp nhất",
+     "options": [
+      "A. Mật độ năng lượng phụ thuộc năng lượng chiếu và diện tích chiếu; do đó cần xem xét công suất, thời gian và diện tích để xác định liều phù hợp.",
+      "B. Liều Laser chỉ phụ thuộc công suất đầu phát, không phụ thuộc thời gian chiếu.",
+      "C. Khi tăng diện tích chiếu, mật độ năng lượng luôn tăng nếu giữ nguyên công suất.",
+      "D. Thời gian chiếu không ảnh hưởng đến năng lượng Laser truyền đến mô khi thiết bị hoạt động liên tục."
+     ],
+     "correct": "A. Mật độ năng lượng phụ thuộc năng lượng chiếu và diện tích chiếu; do đó cần xem xét công suất, thời gian và diện tích để xác định liều phù hợp.",
+     "explain": "Mật độ năng lượng = năng lượng / diện tích = công suất × thời gian / diện tích → phải xét cả P, t và S để chọn liều phù hợp.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-28",
+     "num": 28,
+     "text": "Trong điều trị tật cận thị của mắt, tia Laser tạo ra hiệu ứng",
+     "options": [
+      "A. Quang bốc bay hơi",
+      "B. Quang đông",
+      "C. Kích thích sinh học",
+      "D. Quang cơ"
+     ],
+     "correct": "A. Quang bốc bay hơi",
+     "explain": "Chữa cận thị bằng laser (PRK, LASIK) dùng hiệu ứng quang bốc bay hơi: gọt mỏng chính xác từng lớp giác mạc, ít gây tổn thương nhiệt.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-29",
+     "num": 29,
+     "text": "Sắp xếp theo thứ tự thời gian phát minh ra phương pháp phẫu thuật chữa tật cận thị",
+     "options": [
+      "A. Hình 1-2-3-4",
+      "B. Hình 3-4-2-1",
+      "C. Hình 3-4-1-2",
+      "D. Hình 4-3-1-2"
+     ],
+     "correct": "C. Hình 3-4-1-2",
+     "explain": "Thứ tự ra đời: RK (Hình 3 – rạch giác mạc hình nan hoa) → PRK (Hình 4 – laser gọt bề mặt giác mạc) → LASIK (Hình 1 – lật vạt giác mạc rồi gọt) → laser tác động bên trong giác mạc, không lật vạt (Hình 2).",
+     "tip": null,
+     "figure": {
+      "src": "images/phau-thuat-can-thi.png",
+      "alt": "Bốn phương pháp phẫu thuật chữa tật cận thị: Hình 1 LASIK, Hình 2 laser trong giác mạc, Hình 3 RK, Hình 4 PRK"
+     },
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b5-30",
+     "num": 30,
+     "text": "Laser châm trong Y học cổ truyền: Trong kỹ thuật Laser châm, đầu phát được đặt hướng vào huyệt với diện tích chiếu nhỏ. Nếu công suất và thời gian chiếu được giữ nguyên, việc giảm diện tích điểm chiếu có ý nghĩa lý sinh nào sau đây",
+     "options": [
+      "A. Làm giảm năng lượng tổng cộng truyền đến mô.",
+      "B. Làm tăng mật độ năng lượng trên vùng chiếu, nếu năng lượng phân bố trên diện tích đó tương ứng.",
+      "C. Làm tăng bước sóng của photon khi đi vào huyệt.",
+      "D. Làm giảm khả năng hấp thụ photon của mô do chùm tia hội tụ."
+     ],
+     "correct": "B. Làm tăng mật độ năng lượng trên vùng chiếu, nếu năng lượng phân bố trên diện tích đó tương ứng.",
+     "explain": "Mật độ năng lượng = P·t / S. Giữ nguyên P và t, giảm diện tích điểm chiếu S → mật độ năng lượng tại huyệt tăng; năng lượng tổng và bước sóng không đổi.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    }
+   ]
+  },
+  {
+   "id": "buc-xa",
+   "part": "ly-thuyet",
+   "label": "Bài 6",
+   "title": "Bức xạ ion hóa và cơ thể sống",
+   "short": "Bức xạ ion hóa",
+   "icon": "svg:phong-xa",
+   "num": 6,
+   "name": "Bài 6 · Bức xạ ion hóa",
+   "questions": [
+    {
+     "id": "b6-1",
+     "num": 1,
+     "text": "Bộ phận nào của tế bào nhạy cảm nhất với bức xạ ion hóa",
+     "options": [
+      "A. Màng tế bào",
+      "B. Ty thể",
+      "C. Nhân tế bào chứa ADN",
+      "D. Ribosome"
+     ],
+     "correct": "C. Nhân tế bào chứa ADN",
+     "explain": "ADN trong nhân là \"bia\" nhạy cảm nhất với bức xạ ion hóa; tổn thương ADN gây đột biến hoặc làm tế bào chết.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-2",
+     "num": 2,
+     "text": "Tế bào nào sau đây nhạy cảm nhất với bức xạ ion hóa",
+     "options": [
+      "A. Tế bào thần kinh",
+      "B. Tế bào cơ",
+      "C. Tế bào đang phân chia mạnh",
+      "D. Tế bào xương trưởng thành"
+     ],
+     "correct": "C. Tế bào đang phân chia mạnh",
+     "explain": "Tế bào phân chia càng mạnh, càng ít biệt hóa thì càng nhạy cảm phóng xạ (định luật Bergonie – Tribondeau). Tế bào thần kinh, cơ, xương trưởng thành ít nhạy.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-3",
+     "num": 3,
+     "text": "Trong y học, tia X được ứng dụng chủ yếu để",
+     "options": [
+      "A. Điều trị tăng huyết áp",
+      "B. Chẩn đoán hình ảnh xương và cơ quan nội tạng",
+      "C. Đo nhịp tim",
+      "D. Kích thích miễn dịch"
+     ],
+     "correct": "B. Chẩn đoán hình ảnh xương và cơ quan nội tạng",
+     "explain": "Tia X đâm xuyên và bị các mô hấp thụ khác nhau → dùng chủ yếu để chẩn đoán hình ảnh xương và nội tạng (X-quang, CT).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-4",
+     "num": 4,
+     "text": "Đồng vị phóng xạ I-131 thường được sử dụng trong y học để:",
+     "options": [
+      "A. Chụp cộng hưởng từ",
+      "B. Điều trị và chẩn đoán bệnh tuyến giáp",
+      "C. Điều trị gãy xương",
+      "D. Kiểm tra chức năng gan"
+     ],
+     "correct": "B. Điều trị và chẩn đoán bệnh tuyến giáp",
+     "explain": "I-131 được tuyến giáp hấp thu giống iod thường → dùng để chẩn đoán (đo độ tập trung) và điều trị bệnh tuyến giáp (cường giáp, ung thư giáp).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-5",
+     "num": 5,
+     "text": "Ưu điểm quan trọng của xạ trị trong điều trị ung thư là:",
+     "options": [
+      "A. Tập trung liều bức xạ vào khối u, đồng thời hạn chế tương đối tổn thương mô lành",
+      "B. Không gây tác dụng phụ",
+      "C. Thay thế hoàn toàn phẫu thuật",
+      "D. Không cần tính liều bức xạ"
+     ],
+     "correct": "A. Tập trung liều bức xạ vào khối u, đồng thời hạn chế tương đối tổn thương mô lành",
+     "explain": "Xạ trị tập trung liều vào khối u, đồng thời hạn chế tương đối liều cho mô lành. Xạ trị vẫn có tác dụng phụ và bắt buộc phải tính liều.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-6",
+     "num": 6,
+     "text": "Sắp xếp theo thứ tự tăng dần tác dụng sinh học phụ thuộc vào năng lượng tia phóng xạ",
+     "options": [
+      "A. Chùm hạt alpha, tia bêta, tia gamma từ nguồn 60Co, chùm hạt nơtron.",
+      "B. Tia gamma từ nguồn 60Co, chùm hạt nơtron, chùm hạt alpha, tia bêta.",
+      "C. Tia gamma từ nguồn 60Co, tia bêta, chùm hạt nơtron, chùm hạt alpha.",
+      "D. Chùm hạt alpha, tia gamma từ nguồn 60Co, chùm hạt nơtron, tia bêta."
+     ],
+     "correct": "C. Tia gamma từ nguồn 60Co, tia bêta, chùm hạt nơtron, chùm hạt alpha.",
+     "explain": "Tác dụng sinh học tăng theo khả năng ion hóa (hệ số truyền năng lượng tuyến tính): gamma Co-60 < bêta < nơtron < alpha.",
+     "tip": "γ < β < n < α.",
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-7",
+     "num": 7,
+     "text": "Ảnh hưởng của bản chất và năng lượng tia phóng xạ đến hiệu ứng sinh học. Chọn câu ĐÚNG",
+     "options": [
+      "A. Tia bêta, alpha có thể tác dụng vào các tổ chức sâu bên trong cơ thể.",
+      "B. Tia gamma và tia X chỉ có tác dụng ở các tổ chức nông.",
+      "C. Hệ số truyền năng lượng càng lớn thì số ion được tạo ra càng ít.",
+      "D. Cùng một loại tia, năng lượng tia càng lớn thì khả năng xuyên sâu càng nhiều."
+     ],
+     "correct": "D. Cùng một loại tia, năng lượng tia càng lớn thì khả năng xuyên sâu càng nhiều.",
+     "explain": "Cùng một loại tia, năng lượng càng lớn thì xuyên càng sâu. A sai (alpha, bêta xuyên kém), B sai (gamma, X xuyên sâu), C sai (hệ số truyền năng lượng càng lớn thì tạo càng nhiều ion).",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-8",
+     "num": 8,
+     "text": "Ảnh hưởng của môi trường chiếu xạ đối với mức độ tổn thương mô. Chọn phát biểu đúng:",
+     "options": [
+      "A. Khả năng ion hóa của bức xạ càng thấp thì tổn thương mô càng lớn.",
+      "B. Liều chiếu xạ càng thấp thì số phân tử sinh học bị tổn thương càng nhiều.",
+      "C. Hàm lượng nước trong mô càng lớn thì mức độ tổn thương mô càng lớn.",
+      "D. Độ nhạy cảm phóng xạ của sinh vật giảm khi nồng độ oxy trong mô tăng."
+     ],
+     "correct": "C. Hàm lượng nước trong mô càng lớn thì mức độ tổn thương mô càng lớn.",
+     "explain": "Bức xạ ion hóa phân tử nước tạo gốc tự do gây tổn thương gián tiếp → mô càng nhiều nước tổn thương càng nặng. D sai: oxy làm TĂNG độ nhạy cảm phóng xạ.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-9",
+     "num": 9,
+     "text": "Nguồn bức xạ kín. Chọn câu SAI",
+     "options": [
+      "A. Nguồn bức xạ kín là nguồn có kết cấu kín và chắc chắn không để chất phóng xạ của nguồn lọt ra môi trường bên ngoài khi sử dụng, bảo quản và ngay cả khi vận chuyển.",
+      "B. Các nguồn bức xạ kín dùng trong y tế như máy chụp chiếu X quang, các nguồn Co-60, kim Radi dùng để điều trị các khối u,...",
+      "C. Nhân viên làm việc với nguồn phóng xạ kín không những bị chiếu xạ ngoài mà còn có nguy cơ bị chiếu xạ trong do chất phóng xạ vào cơ thể qua 3 con đường: hô hấp, tiêu hóa, da.",
+      "D. Các biện pháp bảo vệ cho nhân viên khi làm việc với nguồn bức xạ kín: rút ngắn thời gian tiếp xúc, tăng khoảng cách với nguồn xạ, dùng các tấm chắn để hấp thụ một phần năng lượng của bức xạ,..."
+     ],
+     "correct": "C. Nhân viên làm việc với nguồn phóng xạ kín không những bị chiếu xạ ngoài mà còn có nguy cơ bị chiếu xạ trong do chất phóng xạ vào cơ thể qua 3 con đường: hô hấp, tiêu hóa, da.",
+     "explain": "Nguồn kín không để chất phóng xạ lọt ra ngoài → nhân viên chỉ bị chiếu xạ ngoài. Nguy cơ chiếu xạ trong (qua hô hấp, tiêu hóa, da) là của nguồn hở → C sai.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-10",
+     "num": 10,
+     "text": "Chiếu xạ để điều trị ung thư gọi là xạ trị. Chọn câu SAI",
+     "options": [
+      "A. Liều hấp thụ của mô lành tăng nhiều hơn so với mô bệnh.",
+      "B. Dùng bức xạ ion hóa để tiêu hủy hoặc kìm hãm sự phát triển của các tế bào bệnh như tế bào ung thư.",
+      "C. Tế bào lành xung quanh ít bị hư hại là do độ nhạy cảm phóng xạ của chúng khác nhau.",
+      "D. Có nhiều cách chiếu xạ điều trị: Nguồn chiếu đặt từ bên ngoài cơ thể, hoặc áp sát mô bệnh, hoặc đưa các nguồn phóng xạ hở vào tận mô bệnh."
+     ],
+     "correct": "A. Liều hấp thụ của mô lành tăng nhiều hơn so với mô bệnh.",
+     "explain": "Xạ trị phải làm liều hấp thụ ở mô bệnh lớn hơn mô lành. Nói liều mô lành tăng nhiều hơn mô bệnh là sai.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-11",
+     "num": 11,
+     "text": "Đặc điểm của các loại bức xạ ion hóa gồm hạt alpha, hạt beta (+), hạt beta (-) và tia gamma. Phát biểu nào sau đây đúng.",
+     "options": [
+      "A. Hạt alpha có khả năng đâm xuyên mạnh nhất và không bị lệch trong điện trường.",
+      "B. Hạt beta (-) là dòng electron, có khả năng ion hóa mạnh hơn hạt alpha.",
+      "C. Hạt beta (+) là dòng positron, có điện tích dương, không bị lệch trong điện trường.",
+      "D. Tia gamma là bức xạ điện từ, có khả năng đâm xuyên mạnh nhất và không bị lệch trong điện trường."
+     ],
+     "correct": "D. Tia gamma là bức xạ điện từ, có khả năng đâm xuyên mạnh nhất và không bị lệch trong điện trường.",
+     "explain": "Tia gamma là bức xạ điện từ, không mang điện → không lệch trong điện trường và đâm xuyên mạnh nhất. Alpha ion hóa mạnh nhất nhưng xuyên kém; bêta (+), bêta (−) mang điện nên bị lệch.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-12",
+     "num": 12,
+     "text": "X-quang – sự suy giảm cường độ tia X: Khi chụp X-quang, cùng một chùm tia X đi qua mô mềm và xương, cường độ tia truyền qua xương thường nhỏ hơn. Nguyên nhân vật lý chủ yếu là:",
+     "options": [
+      "A. Xương làm tăng bước sóng của tia X khi truyền qua.",
+      "B. Xương có mật độ và thành phần nguyên tố làm tăng khả năng hấp thụ tia X.",
+      "C. Xương làm giảm tần số dao động của tia X.",
+      "D. Xương phản xạ hoàn toàn tia X trở lại nguồn phát."
+     ],
+     "correct": "B. Xương có mật độ và thành phần nguyên tố làm tăng khả năng hấp thụ tia X.",
+     "explain": "Xương có mật độ cao và chứa nguyên tố nặng hơn (Ca, P) → hấp thụ tia X mạnh hơn mô mềm → cường độ tia truyền qua xương nhỏ hơn.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-13",
+     "num": 13,
+     "text": "X-quang – bản chất hình ảnh: Trong chụp X-quang thông thường, hình ảnh xương thường sáng hơn mô mềm trên phim hoặc màn hình. Điều này được giải thích đúng nhất bởi:",
+     "options": [
+      "A. Xương phát ra ánh sáng nhìn thấy sau khi hấp thụ tia X.",
+      "B. Xương truyền tia X nhiều hơn mô mềm nên tạo vùng sáng.",
+      "C. Xương hấp thụ tia X mạnh hơn, làm lượng tia đến bộ thu giảm.",
+      "D. Xương làm tăng năng lượng photon tia X truyền qua cơ thể."
+     ],
+     "correct": "C. Xương hấp thụ tia X mạnh hơn, làm lượng tia đến bộ thu giảm.",
+     "explain": "Xương hấp thụ tia X mạnh → ít tia tới bộ thu → vùng tương ứng sáng (trắng) trên phim hoặc màn hình.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-14",
+     "num": 14,
+     "text": "CT-Scanner – nguyên lý tạo ảnh: Điểm khác biệt quan trọng giúp CT-Scanner tạo được hình ảnh lát cắt của cơ thể so với X-quang thông thường là:",
+     "options": [
+      "A. CT sử dụng sóng siêu âm để xác định vị trí mô.",
+      "B. CT đo tín hiệu điện sinh học của các cơ quan.",
+      "C. CT chỉ sử dụng tia X có năng lượng thấp để tăng độ tương phản.",
+      "D. CT thu nhiều phép đo tia X từ các hướng khác nhau và sử dụng máy tính tái tạo hình ảnh lát cắt."
+     ],
+     "correct": "D. CT thu nhiều phép đo tia X từ các hướng khác nhau và sử dụng máy tính tái tạo hình ảnh lát cắt.",
+     "explain": "CT quay quanh cơ thể, đo sự suy giảm tia X theo nhiều hướng rồi dùng máy tính tái tạo ảnh lát cắt.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-15",
+     "num": 15,
+     "text": "CT-Scanner – vai trò detector: Trong máy CT-Scanner, sau khi tia X đi xuyên qua cơ thể bệnh nhân, bộ detector có nhiệm vụ chủ yếu là:",
+     "options": [
+      "A. Chuyển cường độ tia X truyền qua thành tín hiệu điện để hệ thống xử lý và tái tạo ảnh.",
+      "B. Tạo ra tia X thứ cấp để chiếu trực tiếp vào mô bệnh.",
+      "C. Làm tăng năng lượng của photon tia X sau khi xuyên qua cơ thể.",
+      "D. Phát ra sóng siêu âm để xác định độ dày của lát cắt."
+     ],
+     "correct": "A. Chuyển cường độ tia X truyền qua thành tín hiệu điện để hệ thống xử lý và tái tạo ảnh.",
+     "explain": "Detector chuyển cường độ tia X còn lại sau khi xuyên qua cơ thể thành tín hiệu điện để máy tính xử lý và tái tạo ảnh.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-16",
+     "num": 16,
+     "text": "Kỹ thuật đánh dấu phóng xạ – nguyên lý: Một dược chất được gắn đồng vị phóng xạ và đưa vào cơ thể bệnh nhân. Dược chất phân bố đến một cơ quan theo đặc điểm sinh lý của cơ quan đó. Nguyên lý quan trọng nhất giúp ghi nhận hình ảnh là:",
+     "options": [
+      "A. Đồng vị phóng xạ làm tăng nhiệt độ cơ quan và phát ra tia hồng ngoại.",
+      "B. Cơ quan hấp thụ dược chất sẽ phản xạ sóng điện từ về máy ghi hình.",
+      "C. Đồng vị phóng xạ phát ra bức xạ có thể được detector ghi nhận, từ đó xác định sự phân bố của dược chất trong cơ thể.",
+      "D. Dược chất phóng xạ làm thay đổi điện trở của tế bào, máy ghi nhận sự thay đổi này."
+     ],
+     "correct": "C. Đồng vị phóng xạ phát ra bức xạ có thể được detector ghi nhận, từ đó xác định sự phân bố của dược chất trong cơ thể.",
+     "explain": "Đồng vị gắn trên dược chất phát bức xạ; detector ghi nhận bức xạ → biết dược chất phân bố ở đâu, nhiều hay ít trong cơ thể.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-17",
+     "num": 17,
+     "text": "SPECT – thông tin chức năng: Trong kỹ thuật SPECT, một đồng vị phóng xạ phát gamma được đưa vào cơ thể và hệ detector quay quanh bệnh nhân để ghi nhận bức xạ. Giá trị đặc biệt của phương pháp này là:",
+     "options": [
+      "A. Đánh giá trực tiếp độ cứng cơ học của các mô.",
+      "B. Cung cấp thông tin về sự phân bố và hoạt động chức năng của các cơ quan thông qua dược chất phóng xạ.",
+      "C. Đo chính xác điện thế hoạt động của từng tế bào thần kinh.",
+      "D. Xác định cấu trúc giải phẫu bằng sự phản xạ của sóng âm."
+     ],
+     "correct": "B. Cung cấp thông tin về sự phân bố và hoạt động chức năng của các cơ quan thông qua dược chất phóng xạ.",
+     "explain": "SPECT là kỹ thuật y học hạt nhân: cho thông tin về sự phân bố và hoạt động chức năng của cơ quan qua dược chất phóng xạ.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-18",
+     "num": 18,
+     "text": "PET – nguyên lý phát hiện: Trong kỹ thuật PET, đồng vị phóng xạ phát positron. Sau khi positron tương tác với electron trong mô, hiện tượng hủy cặp tạo ra hai photon gamma. PET xác định vị trí sự kiện này chủ yếu dựa vào:",
+     "options": [
+      "A. Đo sự thay đổi nhiệt độ của mô sau hủy cặp.",
+      "B. Đo độ lệch của positron trong từ trường.",
+      "C. Ghi nhận một photon gamma duy nhất phát ra từ mô.",
+      "D. Phát hiện đồng thời hai photon gamma theo các hướng gần đối nhau bằng hệ detector."
+     ],
+     "correct": "D. Phát hiện đồng thời hai photon gamma theo các hướng gần đối nhau bằng hệ detector.",
+     "explain": "Hủy cặp positron – electron tạo hai photon gamma bay gần ngược chiều nhau; PET ghi nhận đồng thời hai photon để xác định vị trí phát.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-19",
+     "num": 19,
+     "text": "Xạ trị – cơ chế tác dụng sinh học: Trong xạ trị ung thư, việc sử dụng bức xạ ion hóa nhằm tiêu diệt hoặc ức chế sự phát triển của tế bào ung thư chủ yếu do:",
+     "options": [
+      "A. Bức xạ gây tổn thương các phân tử quan trọng, đặc biệt DNA, làm tế bào mất khả năng phân chia hoặc chết.",
+      "B. Bức xạ làm tăng lượng oxy trong tế bào ung thư đến mức tế bào tự phân hủy.",
+      "C. Bức xạ làm tế bào ung thư chuyển hoàn toàn thành tế bào bình thường.",
+      "D. Bức xạ chỉ tác động đến tế bào có kích thước lớn hơn tế bào lành."
+     ],
+     "correct": "A. Bức xạ gây tổn thương các phân tử quan trọng, đặc biệt DNA, làm tế bào mất khả năng phân chia hoặc chết.",
+     "explain": "Bức xạ ion hóa gây tổn thương các phân tử quan trọng, nhất là ADN (trực tiếp hoặc qua gốc tự do) → tế bào ung thư mất khả năng phân chia hoặc chết.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    },
+    {
+     "id": "b6-20",
+     "num": 20,
+     "text": "Xạ trị – tối ưu liều: Trong xạ trị ung thư, bác sĩ thường sử dụng nhiều chùm tia chiếu từ các hướng khác nhau hội tụ vào vùng khối u. Cơ sở vật lý của kỹ thuật này là:",
+     "options": [
+      "A. Mỗi chùm tia làm giảm hoàn toàn năng lượng của các chùm tia còn lại.",
+      "B. Tia bức xạ chỉ gây tác dụng sinh học khi chiếu vuông góc với bề mặt cơ thể.",
+      "C. Có thể tập trung liều hấp thụ cao tại khối u trong khi hạn chế liều tại mô lành nằm trên đường đi của từng chùm tia.",
+      "D. Khi nhiều chùm tia giao nhau, năng lượng bức xạ bị triệt tiêu nên mô lành không bị ảnh hưởng."
+     ],
+     "correct": "C. Có thể tập trung liều hấp thụ cao tại khối u trong khi hạn chế liều tại mô lành nằm trên đường đi của từng chùm tia.",
+     "explain": "Nhiều chùm tia từ nhiều hướng hội tụ tại khối u → liều cộng dồn cao ở khối u, còn mỗi vùng mô lành trên đường đi chỉ nhận liều của một chùm.",
+     "tip": null,
+     "figure": null,
+     "exercise": false,
+     "dang": null
+    }
+   ]
+  },
+  {
+   "id": "de-261",
+   "part": "bai-tap",
+   "label": "Đề 261",
+   "title": "Kiểm tra định kỳ – Đề 261",
+   "short": "Đề 261",
+   "icon": "svg:de-thi",
+   "num": 7,
+   "name": "Đề 261",
+   "questions": [
+    {
+     "id": "d261-1",
+     "num": 1,
+     "text": "Khi chúng ta đứng trên một chân và nhón cao gót chân là một trường hợp về đòn bẩy loại nào?",
+     "options": [
+      "A. Đòn bẩy loại 1",
+      "B. Đòn bẩy loại 2",
+      "C. Đòn bẩy loại 3",
+      "D. Không phải đòn bẩy"
+     ],
+     "correct": "B. Đòn bẩy loại 2",
+     "explain": "Nhón gót: điểm tựa O ở mũi bàn chân (một đầu), lực F của cơ bắp chân kéo ở gót (đầu kia), trọng lượng P của cơ thể đặt ở khoảng giữa (cổ chân).\nĐiểm tựa ở một đầu, tải ở giữa → đòn bẩy loại 2.",
+     "tip": "Loại 1: điểm tựa ở giữa · Loại 2: TẢI ở giữa · Loại 3: LỰC ở giữa.",
+     "figure": null,
+     "exercise": false,
+     "dang": {
+      "num": 1,
+      "title": "Đòn bẩy & momen lực"
+     }
+    },
+    {
+     "id": "d261-2",
+     "num": 2,
+     "text": "Hãy tính độ tăng áp suất vào chất lỏng trong ống tiêm, khi cô y tá tác dụng một lực 40 N vào pittông của ống tiêm có bán kính 1,1 cm.",
+     "options": [
+      "A. 10,5 Pa",
+      "B. 579 Pa",
+      "C. 1,05×10⁵ Pa",
+      "D. 4,21×10⁵ Pa"
+     ],
+     "correct": "C. 1,05×10⁵ Pa",
+     "explain": "Δp = F/S = F/(πr²)\nr = 1,1 cm = 0,011 m → S = π·0,011² ≈ 3,8×10⁻⁴ m²\nΔp = 40 / 3,8×10⁻⁴ ≈ 1,05×10⁵ Pa",
+     "tip": "Luôn đổi bán kính ra mét trước khi tính S = πr².",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 2,
+      "title": "Áp suất chất lỏng"
+     }
+    },
+    {
+     "id": "d261-3",
+     "num": 3,
+     "text": "Ở một người trưởng thành, trong trạng thái thư giãn, tốc độ trung bình của dòng máu trong động mạch chủ là 33 cm/s. Hỏi lưu lượng máu qua đó là bao nhiêu ml/giây? Biết bán kính động mạch chủ là 1 cm. Xem máu là chất lưu lý tưởng (1 cm³ = 1 ml).",
+     "options": [
+      "A. ≈ 0,0104 ml/s",
+      "B. ≈ 25,92 ml/s",
+      "C. ≈ 33 ml/s",
+      "D. ≈ 103,7 ml/s"
+     ],
+     "correct": "D. ≈ 103,7 ml/s",
+     "explain": "Q = S·v = πr²·v (giữ đơn vị cm, cm/s → cm³/s = ml/s)\nQ = π·1²·33 ≈ 103,7 cm³/s ≈ 103,7 ml/s",
+     "tip": "1 cm³ = 1 ml — tính bằng cm và cm/s là ra thẳng ml/s.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 3,
+      "title": "Phương trình liên tục"
+     }
+    },
+    {
+     "id": "d261-4",
+     "num": 4,
+     "text": "Một ống tiêm có đường kính d₁ = 1 cm lắp kim tiêm có đường kính d₂ = 1 mm. Nếu bỏ qua ma sát và trọng lực thì khi ấn vào pittông, nước trong ống tiêm phụt ra với vận tốc 16 m/s. Cho ρ = 10³ kg/m³, áp suất khí quyển p₀ = 10⁵ Pa. Xác định lực ấn pittông.",
+     "options": [
+      "A. ≈ 10,05 N",
+      "B. ≈ 20,1 N",
+      "C. ≈ 40,21 N",
+      "D. ≈ 80,42 N"
+     ],
+     "correct": "A. ≈ 10,05 N",
+     "explain": "Bernoulli (ống nằm ngang): p₀ + F/S₁ + ½ρv₁² = p₀ + ½ρv₂² → F = S₁·½ρ(v₂² − v₁²)\nLiên tục: v₁ = v₂·(d₂/d₁)² = 16·(1/10)² = 0,16 m/s\nS₁ = πd₁²/4 = π·0,01²/4 ≈ 7,85×10⁻⁵ m²\nF = 7,85×10⁻⁵·½·1000·(16² − 0,16²) ≈ 10,1 N",
+     "tip": "p₀ có ở cả hai vế nên triệt tiêu — không cần dùng giá trị 10⁵ Pa.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 4,
+      "title": "Phương trình Bernoulli"
+     }
+    },
+    {
+     "id": "d261-5",
+     "num": 5,
+     "text": "Giả sử sự sơ cứng động mạch đã làm giảm 25% bán kính mạch và chiều dài giảm còn 60% giá trị ban đầu. Để lưu lượng máu không đổi thì hiệu áp suất phải như thế nào? Cho rằng các yếu tố khác giữ không đổi.",
+     "options": [
+      "A. Giảm còn ≈ 0,53 lần",
+      "B. Tăng ≈ 1,9 lần",
+      "C. Tăng ≈ 3,16 lần",
+      "D. Tăng ≈ 5,27 lần"
+     ],
+     "correct": "B. Tăng ≈ 1,9 lần",
+     "explain": "Q = πR⁴Δp/(8ηl) không đổi → Δp tỉ lệ với l/R⁴\nR₂ = 0,75R₁ (giảm 25%), l₂ = 0,6l₁ (còn 60%)\nΔp₂/Δp₁ = (l₂/l₁)·(R₁/R₂)⁴ = 0,6 / 0,75⁴ ≈ 1,9\n→ Hiệu áp suất phải tăng ≈ 1,9 lần.",
+     "tip": "Bán kính ảnh hưởng mũ 4: mạch hẹp một chút là hiệu áp phải tăng rất nhiều.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 5,
+      "title": "Công thức Poiseuille"
+     }
+    },
+    {
+     "id": "d261-6",
+     "num": 6,
+     "text": "Nước biển chảy nhỏ giọt ra ngoài theo ống thẳng đứng có đường kính 3 mm, mỗi giọt cách nhau 1 s. Biết việc vô nước biển mất thời gian 1,5 h. Cho σ = 0,073 N/m, ρ = 1000 kg/m³, g = 10 m/s². Tính thể tích chai.",
+     "options": [
+      "A. ≈ 118,3 ml",
+      "B. ≈ 185,8 ml",
+      "C. ≈ 371,5 ml",
+      "D. ≈ 743 ml"
+     ],
+     "correct": "C. ≈ 371,5 ml",
+     "explain": "Giọt rơi khi trọng lượng = lực căng mặt ngoài: ρV₁g = σπd → V₁ = σπd/(ρg)\nV₁ = 0,073·π·0,003 / (1000·10) ≈ 6,88×10⁻⁸ m³\nSố giọt n = t/t₁ = 1,5·3600/1 = 5400 giọt\nV = n·V₁ ≈ 3,72×10⁻⁴ m³ ≈ 371,5 ml",
+     "tip": "1 m³ = 10⁶ ml. Chu vi miệng ống l = πd (d là đường kính).",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 6,
+      "title": "Hiện tượng bề mặt chất lỏng"
+     }
+    },
+    {
+     "id": "d261-7",
+     "num": 7,
+     "text": "Một người dùng búa gõ nhẹ vào đường sắt; cách đó 1500 m, người thứ hai áp tai vào đường sắt. Người này nghe thấy tiếng gõ sớm hơn bao nhiêu giây so với tiếng gõ truyền trong không khí? Biết tốc độ truyền âm trong không khí là 320 m/s, trong sắt là 1376 m/s.",
+     "options": [
+      "A. ≈ 0,884 s",
+      "B. ≈ 1,09 s",
+      "C. ≈ 1,42 s",
+      "D. ≈ 3,6 s"
+     ],
+     "correct": "D. ≈ 3,6 s",
+     "explain": "Δt = s/v_kk − s/v_s\n= 1500/320 − 1500/1376 ≈ 4,688 − 1,09 ≈ 3,6 s",
+     "tip": "Âm truyền trong chất rắn nhanh hơn trong không khí → nghe qua đường ray trước.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 7,
+      "title": "Vận tốc truyền âm"
+     }
+    },
+    {
+     "id": "d261-8",
+     "num": 8,
+     "text": "Một nhà máy gây ra tiếng ồn có mức cường độ âm 125 dB tại một trạm y tế cách đó 100 m. Muốn giảm tiếng ồn tới mức chịu được 100 dB thì máy phải cách trạm y tế bao xa?",
+     "options": [
+      "A. ≈ 1778,3 m",
+      "B. ≈ 1878,3 m",
+      "C. ≈ 2500 m",
+      "D. ≈ 31 622,8 m"
+     ],
+     "correct": "A. ≈ 1778,3 m",
+     "explain": "L₁ − L₂ = 20·log(r₂/r₁) → r₂ = r₁·10^((L₁−L₂)/20)\nr₂ = 100·10^(25/20) = 100·10^1,25 ≈ 1778,3 m",
+     "tip": "I tỉ lệ 1/r² nên 10·log(I₁/I₂) = 20·log(r₂/r₁).",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 8,
+      "title": "Mức cường độ âm"
+     }
+    },
+    {
+     "id": "d261-9",
+     "num": 9,
+     "text": "Một nguồn phát âm với tần số 800 Hz. Cả nguồn âm và quan sát viên đều chuyển động hướng về phía nhau với vận tốc 100 m/s. Nếu tốc độ truyền âm trong không khí là 340 m/s thì quan sát viên nhận được âm có tần số bao nhiêu?",
+     "options": [
+      "A. ≈ 436,4 Hz",
+      "B. ≈ 1466,7 Hz",
+      "C. ≈ 1800 Hz",
+      "D. ≈ 1942,9 Hz"
+     ],
+     "correct": "B. ≈ 1466,7 Hz",
+     "explain": "Cả nguồn và máy thu chuyển động lại gần nhau → tần số thu được tăng.\nf' = f·(v + v_D)/(v − v_s) = 800·(340 + 100)/(340 − 100) ≈ 1466,7 Hz",
+     "tip": "Lại gần: tử (+), mẫu (−) → f' > f. Ra xa: tử (−), mẫu (+) → f' < f.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 9,
+      "title": "Hiệu ứng Doppler"
+     }
+    },
+    {
+     "id": "d261-10",
+     "num": 10,
+     "text": "Người ta dùng Laser CO₂ có công suất P = 10 W để làm dao mổ. Chùm Laser có bán kính r = 0,1 mm và di chuyển với vận tốc v = 0,5 cm/s trên bề mặt mô mềm. Nhiệt dung riêng của nước c = 4,18 kJ/kg·độ; nhiệt hóa hơi của nước L = 2260 kJ/kg; nhiệt độ cơ thể 37,5 °C; D = 1000 kg/m³. Chiều sâu cực đại của vết cắt trong 2 s là bao nhiêu?",
+     "options": [
+      "A. ≈ 1,98 mm",
+      "B. ≈ 3,73 mm",
+      "C. ≈ 3,97 mm",
+      "D. ≈ 7,93 mm"
+     ],
+     "correct": "C. ≈ 3,97 mm",
+     "explain": "Nhiệt lượng P·t làm nóng nước từ 37,5 °C lên 100 °C rồi hóa hơi: P·t = m(cΔt + L), m = D·V\nV = s·h với s = 2r·v·t → h = P/[D(cΔt + L)·2r·v] (t triệt tiêu)\ncΔt + L = 4180·62,5 + 2,26×10⁶ ≈ 2,52×10⁶ J/kg\nh = 10 / (1000·2,52×10⁶·2·0,0001·0,005) ≈ 3,97 mm",
+     "tip": "Độ sâu vết cắt không phụ thuộc thời gian chiếu — t ở tử và mẫu triệt tiêu.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 10,
+      "title": "Tác dụng nhiệt của Laser"
+     }
+    }
+   ]
+  },
+  {
+   "id": "de-262",
+   "part": "bai-tap",
+   "label": "Đề 262",
+   "title": "Kiểm tra định kỳ – Đề 262",
+   "short": "Đề 262",
+   "icon": "svg:de-thi",
+   "num": 8,
+   "name": "Đề 262",
+   "questions": [
+    {
+     "id": "d262-1",
+     "num": 1,
+     "text": "Khi dùng xe cút kít để chở vật nặng, xe cút kít được xem là đòn bẩy loại nào?",
+     "options": [
+      "A. Đòn bẩy loại 1",
+      "B. Đòn bẩy loại 2",
+      "C. Đòn bẩy loại 3",
+      "D. Không phải đòn bẩy"
+     ],
+     "correct": "B. Đòn bẩy loại 2",
+     "explain": "Xe cút kít: điểm tựa O là bánh xe (một đầu), tay nâng ở đầu kia, vật nặng trong thùng nằm ở khoảng giữa.\nĐiểm tựa ở một đầu, tải ở giữa → đòn bẩy loại 2.",
+     "tip": "Loại 1: điểm tựa ở giữa · Loại 2: TẢI ở giữa · Loại 3: LỰC ở giữa.",
+     "figure": null,
+     "exercise": false,
+     "dang": {
+      "num": 1,
+      "title": "Đòn bẩy & momen lực"
+     }
+    },
+    {
+     "id": "d262-2",
+     "num": 2,
+     "text": "Y tá tác dụng lực 45 N lên pittông bán kính 1,2 cm. Tính độ tăng áp suất trong ống tiêm.",
+     "options": [
+      "A. 9,95 Pa",
+      "B. 597 Pa",
+      "C. 1,19×10³ Pa",
+      "D. 9,95×10⁴ Pa"
+     ],
+     "correct": "D. 9,95×10⁴ Pa",
+     "explain": "Δp = F/S = F/(πr²)\nr = 1,2 cm = 0,012 m → S = π·0,012² ≈ 4,52×10⁻⁴ m²\nΔp = 45 / 4,52×10⁻⁴ ≈ 9,95×10⁴ Pa",
+     "tip": "Luôn đổi bán kính ra mét trước khi tính S = πr².",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 2,
+      "title": "Áp suất chất lỏng"
+     }
+    },
+    {
+     "id": "d262-3",
+     "num": 3,
+     "text": "Máu chảy trong động mạch chủ với vận tốc 32 cm/s, bán kính 0,9 cm. Tính lưu lượng máu theo ml/s.",
+     "options": [
+      "A. ≈ 81,43 ml/s",
+      "B. ≈ 181 ml/s",
+      "C. ≈ 325,7 ml/s",
+      "D. ≈ 8143 ml/s"
+     ],
+     "correct": "A. ≈ 81,43 ml/s",
+     "explain": "Q = S·v = πr²·v (giữ đơn vị cm, cm/s → cm³/s = ml/s)\nQ = π·0,9²·32 ≈ 81,4 cm³/s ≈ 81,4 ml/s",
+     "tip": "1 cm³ = 1 ml — tính bằng cm và cm/s là ra thẳng ml/s.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 3,
+      "title": "Phương trình liên tục"
+     }
+    },
+    {
+     "id": "d262-4",
+     "num": 4,
+     "text": "Ống tiêm có đường kính pittông 10 mm, kim 2 mm. Nước phụt ra với vận tốc 10 m/s. Cho ρ = 1000 kg/m³, p₀ = 10⁵ Pa; bỏ qua ma sát và trọng lực. Tính lực ấn pittông.",
+     "options": [
+      "A. ≈ 0,377 N",
+      "B. ≈ 3,92 N",
+      "C. ≈ 7,84 N",
+      "D. ≈ 15,68 N"
+     ],
+     "correct": "B. ≈ 3,92 N",
+     "explain": "Bernoulli (ống nằm ngang): p₀ + F/S₁ + ½ρv₁² = p₀ + ½ρv₂² → F = S₁·½ρ(v₂² − v₁²)\nLiên tục: v₁ = v₂·(d₂/d₁)² = 10·(2/10)² = 0,4 m/s\nS₁ = πd₁²/4 = π·0,01²/4 ≈ 7,85×10⁻⁵ m²\nF = 7,85×10⁻⁵·½·1000·(10² − 0,4²) ≈ 3,92 N",
+     "tip": "p₀ có ở cả hai vế nên triệt tiêu — không cần dùng giá trị 10⁵ Pa.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 4,
+      "title": "Phương trình Bernoulli"
+     }
+    },
+    {
+     "id": "d262-5",
+     "num": 5,
+     "text": "Bán kính động mạch giảm 30%, chiều dài tăng 20%. Muốn lưu lượng không đổi, hiệu áp suất phải thay đổi bao nhiêu lần?",
+     "options": [
+      "A. Giảm còn ≈ 0,2 lần",
+      "B. Tăng ≈ 2,45 lần",
+      "C. Tăng ≈ 4,16 lần",
+      "D. Tăng ≈ 5 lần"
+     ],
+     "correct": "D. Tăng ≈ 5 lần",
+     "explain": "Q = πR⁴Δp/(8ηl) không đổi → Δp tỉ lệ với l/R⁴\nR₂ = 0,7R₁ (giảm 30%), l₂ = 1,2l₁ (tăng 20%)\nΔp₂/Δp₁ = (l₂/l₁)·(R₁/R₂)⁴ = 1,2 / 0,7⁴ ≈ 5\n→ Hiệu áp suất phải tăng ≈ 5 lần.",
+     "tip": "Bán kính ảnh hưởng mũ 4: mạch hẹp một chút là hiệu áp phải tăng rất nhiều.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 5,
+      "title": "Công thức Poiseuille"
+     }
+    },
+    {
+     "id": "d262-6",
+     "num": 6,
+     "text": "Nước biển nhỏ qua ống đường kính 3,5 mm, mỗi giọt cách nhau 1 s. Cho σ = 0,073 N/m, ρ = 1000 kg/m³, g = 10 m/s². Nếu truyền trong 1,2 giờ, tính thể tích chai.",
+     "options": [
+      "A. ≈ 5,78 ml",
+      "B. ≈ 110,4 ml",
+      "C. ≈ 173,4 ml",
+      "D. ≈ 346,8 ml"
+     ],
+     "correct": "D. ≈ 346,8 ml",
+     "explain": "Giọt rơi khi trọng lượng = lực căng mặt ngoài: ρV₁g = σπd → V₁ = σπd/(ρg)\nV₁ = 0,073·π·0,0035 / (1000·10) ≈ 8,03×10⁻⁸ m³\nSố giọt n = t/t₁ = 1,2·3600/1 = 4320 giọt\nV = n·V₁ ≈ 3,47×10⁻⁴ m³ ≈ 346,8 ml",
+     "tip": "1 m³ = 10⁶ ml. Chu vi miệng ống l = πd (d là đường kính).",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 6,
+      "title": "Hiện tượng bề mặt chất lỏng"
+     }
+    },
+    {
+     "id": "d262-7",
+     "num": 7,
+     "text": "Hai người cách nhau 1800 m; âm truyền trong sắt 1400 m/s và trong không khí 340 m/s. Tính thời gian nghe qua sắt sớm hơn qua không khí.",
+     "options": [
+      "A. ≈ 4,01 s",
+      "B. ≈ 5,29 s",
+      "C. ≈ 6,58 s",
+      "D. ≈ 8,02 s"
+     ],
+     "correct": "A. ≈ 4,01 s",
+     "explain": "Δt = s/v_kk − s/v_s\n= 1800/340 − 1800/1400 ≈ 5,294 − 1,286 ≈ 4,01 s",
+     "tip": "Âm truyền trong chất rắn nhanh hơn trong không khí → nghe qua đường ray trước.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 7,
+      "title": "Vận tốc truyền âm"
+     }
+    },
+    {
+     "id": "d262-8",
+     "num": 8,
+     "text": "Mức cường độ âm là 118 dB tại 100 m. Muốn giảm còn 98 dB thì phải cách nguồn bao nhiêu mét?",
+     "options": [
+      "A. ≈ 316,2 m",
+      "B. ≈ 1000 m",
+      "C. ≈ 2000 m",
+      "D. ≈ 10 000 m"
+     ],
+     "correct": "B. ≈ 1000 m",
+     "explain": "L₁ − L₂ = 20·log(r₂/r₁) → r₂ = r₁·10^((L₁−L₂)/20)\nr₂ = 100·10^(20/20) = 100·10^1 ≈ 1000 m",
+     "tip": "I tỉ lệ 1/r² nên 10·log(I₁/I₂) = 20·log(r₂/r₁).",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 8,
+      "title": "Mức cường độ âm"
+     }
+    },
+    {
+     "id": "d262-9",
+     "num": 9,
+     "text": "Nguồn âm 750 Hz, người quan sát chuyển động hướng về nguồn với 60 m/s; nguồn đứng yên, vận tốc âm 340 m/s. Tính tần số nhận được.",
+     "options": [
+      "A. ≈ 617,6 Hz",
+      "B. ≈ 637,5 Hz",
+      "C. ≈ 882,4 Hz",
+      "D. ≈ 910,7 Hz"
+     ],
+     "correct": "C. ≈ 882,4 Hz",
+     "explain": "Máy thu chuyển động lại gần, nguồn đứng yên → tần số thu được tăng.\nf' = f·(v + v_D)/v = 750·(340 + 60)/340 ≈ 882,4 Hz",
+     "tip": "Lại gần: tử (+), mẫu (−) → f' > f. Ra xa: tử (−), mẫu (+) → f' < f.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 9,
+      "title": "Hiệu ứng Doppler"
+     }
+    },
+    {
+     "id": "d262-10",
+     "num": 10,
+     "text": "Laser CO₂ công suất 100 W, bán kính chùm 1,2 mm, vận tốc 1,5 mm/s. Trong 2 s, nước được đun từ 37 °C đến 100 °C rồi hóa hơi. Cho c = 4200 J/(kg·°C), L = 2,26×10⁶ J/kg, ρ = 1000 kg/m³. Bỏ qua hao phí. Tính chiều sâu vết cắt.",
+     "options": [
+      "A. ≈ 0,011 mm",
+      "B. ≈ 5,5 mm",
+      "C. ≈ 10,36 mm",
+      "D. ≈ 11 mm"
+     ],
+     "correct": "D. ≈ 11 mm",
+     "explain": "Nhiệt lượng P·t làm nóng nước từ 37 °C lên 100 °C rồi hóa hơi: P·t = m(cΔt + L), m = D·V\nV = s·h với s = 2r·v·t → h = P/[D(cΔt + L)·2r·v] (t triệt tiêu)\ncΔt + L = 4200·63 + 2,26×10⁶ ≈ 2,52×10⁶ J/kg\nh = 100 / (1000·2,52×10⁶·2·0,0012·0,0015) ≈ 11 mm",
+     "tip": "Độ sâu vết cắt không phụ thuộc thời gian chiếu — t ở tử và mẫu triệt tiêu.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 10,
+      "title": "Tác dụng nhiệt của Laser"
+     }
+    }
+   ]
+  },
+  {
+   "id": "de-263",
+   "part": "bai-tap",
+   "label": "Đề 263",
+   "title": "Kiểm tra định kỳ – Đề 263",
+   "short": "Đề 263",
+   "icon": "svg:de-thi",
+   "num": 9,
+   "name": "Đề 263",
+   "questions": [
+    {
+     "id": "d263-1",
+     "num": 1,
+     "text": "Khi đứng trên một chân và nhón gót chân, bàn chân là đòn bẩy loại nào?",
+     "options": [
+      "A. Đòn bẩy loại 1",
+      "B. Đòn bẩy loại 2",
+      "C. Đòn bẩy loại 3",
+      "D. Không phải đòn bẩy"
+     ],
+     "correct": "B. Đòn bẩy loại 2",
+     "explain": "Nhón gót: điểm tựa O ở mũi bàn chân (một đầu), lực F của cơ bắp chân kéo ở gót (đầu kia), trọng lượng P của cơ thể đặt ở khoảng giữa (cổ chân).\nĐiểm tựa ở một đầu, tải ở giữa → đòn bẩy loại 2.",
+     "tip": "Loại 1: điểm tựa ở giữa · Loại 2: TẢI ở giữa · Loại 3: LỰC ở giữa.",
+     "figure": null,
+     "exercise": false,
+     "dang": {
+      "num": 1,
+      "title": "Đòn bẩy & momen lực"
+     }
+    },
+    {
+     "id": "d263-2",
+     "num": 2,
+     "text": "Lực 55 N tác dụng lên pittông bán kính 1,0 cm. Tính độ tăng áp suất trong chất lỏng.",
+     "options": [
+      "A. 1,75×10⁵ Pa",
+      "B. 5,5×10⁵ Pa",
+      "C. 7×10⁵ Pa",
+      "D. 1,75×10⁷ Pa"
+     ],
+     "correct": "A. 1,75×10⁵ Pa",
+     "explain": "Δp = F/S = F/(πr²)\nr = 1 cm = 0,01 m → S = π·0,01² ≈ 3,14×10⁻⁴ m²\nΔp = 55 / 3,14×10⁻⁴ ≈ 1,75×10⁵ Pa",
+     "tip": "Luôn đổi bán kính ra mét trước khi tính S = πr².",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 2,
+      "title": "Áp suất chất lỏng"
+     }
+    },
+    {
+     "id": "d263-3",
+     "num": 3,
+     "text": "Máu chảy với vận tốc trung bình 28 cm/s trong mạch bán kính 1,2 cm. Tính lưu lượng theo ml/s.",
+     "options": [
+      "A. ≈ 40,32 ml/s",
+      "B. ≈ 126,7 ml/s",
+      "C. ≈ 211,1 ml/s",
+      "D. ≈ 506,7 ml/s"
+     ],
+     "correct": "B. ≈ 126,7 ml/s",
+     "explain": "Q = S·v = πr²·v (giữ đơn vị cm, cm/s → cm³/s = ml/s)\nQ = π·1,2²·28 ≈ 126,7 cm³/s ≈ 126,7 ml/s",
+     "tip": "1 cm³ = 1 ml — tính bằng cm và cm/s là ra thẳng ml/s.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 3,
+      "title": "Phương trình liên tục"
+     }
+    },
+    {
+     "id": "d263-4",
+     "num": 4,
+     "text": "Ống tiêm có đường kính pittông 14 mm, kim 1,4 mm. Nước ra với vận tốc 6 m/s. Cho ρ = 1000 kg/m³, p₀ = 10⁵ Pa; bỏ qua ma sát và trọng lực. Tính lực tác dụng lên pittông.",
+     "options": [
+      "A. ≈ 0,0277 N",
+      "B. ≈ 0,457 N",
+      "C. ≈ 2,77 N",
+      "D. ≈ 5,54 N"
+     ],
+     "correct": "C. ≈ 2,77 N",
+     "explain": "Bernoulli (ống nằm ngang): p₀ + F/S₁ + ½ρv₁² = p₀ + ½ρv₂² → F = S₁·½ρ(v₂² − v₁²)\nLiên tục: v₁ = v₂·(d₂/d₁)² = 6·(1,4/14)² = 0,06 m/s\nS₁ = πd₁²/4 = π·0,014²/4 ≈ 1,54×10⁻⁴ m²\nF = 1,54×10⁻⁴·½·1000·(6² − 0,06²) ≈ 2,77 N",
+     "tip": "p₀ có ở cả hai vế nên triệt tiêu — không cần dùng giá trị 10⁵ Pa.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 4,
+      "title": "Phương trình Bernoulli"
+     }
+    },
+    {
+     "id": "d263-5",
+     "num": 5,
+     "text": "Bán kính động mạch giảm 25%, chiều dài còn 70% ban đầu. Muốn lưu lượng không đổi, hiệu áp suất cần thay đổi như thế nào?",
+     "options": [
+      "A. Giảm còn ≈ 0,22 lần",
+      "B. Giảm còn ≈ 0,45 lần",
+      "C. Tăng ≈ 1,24 lần",
+      "D. Tăng ≈ 2,21 lần"
+     ],
+     "correct": "D. Tăng ≈ 2,21 lần",
+     "explain": "Q = πR⁴Δp/(8ηl) không đổi → Δp tỉ lệ với l/R⁴\nR₂ = 0,75R₁ (giảm 25%), l₂ = 0,7l₁ (còn 70%)\nΔp₂/Δp₁ = (l₂/l₁)·(R₁/R₂)⁴ = 0,7 / 0,75⁴ ≈ 2,21\n→ Hiệu áp suất phải tăng ≈ 2,21 lần.",
+     "tip": "Bán kính ảnh hưởng mũ 4: mạch hẹp một chút là hiệu áp phải tăng rất nhiều.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 5,
+      "title": "Công thức Poiseuille"
+     }
+    },
+    {
+     "id": "d263-6",
+     "num": 6,
+     "text": "Chai nước biển truyền trong 1,5 giờ. Ống có đường kính 4 mm, mỗi giọt cách nhau 0,8 s. Cho σ = 0,073 N/m, ρ = 1000 kg/m³, g = 10 m/s². Tính thể tích chai.",
+     "options": [
+      "A. ≈ 309,6 ml",
+      "B. ≈ 619,2 ml",
+      "C. ≈ 1238,4 ml",
+      "D. ≈ 6192,1 ml"
+     ],
+     "correct": "B. ≈ 619,2 ml",
+     "explain": "Giọt rơi khi trọng lượng = lực căng mặt ngoài: ρV₁g = σπd → V₁ = σπd/(ρg)\nV₁ = 0,073·π·0,004 / (1000·10) ≈ 9,17×10⁻⁸ m³\nSố giọt n = t/t₁ = 1,5·3600/0,8 = 6750 giọt\nV = n·V₁ ≈ 6,19×10⁻⁴ m³ ≈ 619,2 ml",
+     "tip": "1 m³ = 10⁶ ml. Chu vi miệng ống l = πd (d là đường kính).",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 6,
+      "title": "Hiện tượng bề mặt chất lỏng"
+     }
+    },
+    {
+     "id": "d263-7",
+     "num": 7,
+     "text": "Người nghe cách nơi gõ đường ray 1500 m. Vận tốc âm trong sắt 1300 m/s, trong không khí 330 m/s. Tính chênh lệch thời gian nghe được hai tiếng gõ.",
+     "options": [
+      "A. ≈ 1,15 s",
+      "B. ≈ 3,39 s",
+      "C. ≈ 4,55 s",
+      "D. ≈ 5,7 s"
+     ],
+     "correct": "B. ≈ 3,39 s",
+     "explain": "Δt = s/v_kk − s/v_s\n= 1500/330 − 1500/1300 ≈ 4,545 − 1,154 ≈ 3,39 s",
+     "tip": "Âm truyền trong chất rắn nhanh hơn trong không khí → nghe qua đường ray trước.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 7,
+      "title": "Vận tốc truyền âm"
+     }
+    },
+    {
+     "id": "d263-8",
+     "num": 8,
+     "text": "Mức cường độ âm 125 dB tại 50 m. Cần cách nguồn bao nhiêu để còn 100 dB?",
+     "options": [
+      "A. ≈ 174,5 m",
+      "B. ≈ 210,8 m",
+      "C. ≈ 889,1 m",
+      "D. ≈ 15 811,4 m"
+     ],
+     "correct": "C. ≈ 889,1 m",
+     "explain": "L₁ − L₂ = 20·log(r₂/r₁) → r₂ = r₁·10^((L₁−L₂)/20)\nr₂ = 50·10^(25/20) = 50·10^1,25 ≈ 889,1 m",
+     "tip": "I tỉ lệ 1/r² nên 10·log(I₁/I₂) = 20·log(r₂/r₁).",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 8,
+      "title": "Mức cường độ âm"
+     }
+    },
+    {
+     "id": "d263-9",
+     "num": 9,
+     "text": "Nguồn âm 800 Hz và người quan sát cùng chuyển động hướng về nhau, mỗi bên 80 m/s. Vận tốc âm 340 m/s. Tính tần số nhận được.",
+     "options": [
+      "A. ≈ 495,2 Hz",
+      "B. ≈ 988,2 Hz",
+      "C. ≈ 1046,2 Hz",
+      "D. ≈ 1292,3 Hz"
+     ],
+     "correct": "D. ≈ 1292,3 Hz",
+     "explain": "Cả nguồn và máy thu chuyển động lại gần nhau → tần số thu được tăng.\nf' = f·(v + v_D)/(v − v_s) = 800·(340 + 80)/(340 − 80) ≈ 1292,3 Hz",
+     "tip": "Lại gần: tử (+), mẫu (−) → f' > f. Ra xa: tử (−), mẫu (+) → f' < f.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 9,
+      "title": "Hiệu ứng Doppler"
+     }
+    },
+    {
+     "id": "d263-10",
+     "num": 10,
+     "text": "Laser CO₂ công suất 90 W, bán kính 1,5 mm, tốc độ 2 mm/s. Trong 3 s, nước được đun từ 37 °C đến 100 °C rồi hóa hơi. Cho c = 4200 J/(kg·°C), L = 2,26×10⁶ J/kg, ρ = 1000 kg/m³. Tính chiều sâu vết cắt.",
+     "options": [
+      "A. ≈ 5,94 mm",
+      "B. ≈ 6,64 mm",
+      "C. ≈ 11,88 mm",
+      "D. ≈ 56,69 mm"
+     ],
+     "correct": "A. ≈ 5,94 mm",
+     "explain": "Nhiệt lượng P·t làm nóng nước từ 37 °C lên 100 °C rồi hóa hơi: P·t = m(cΔt + L), m = D·V\nV = s·h với s = 2r·v·t → h = P/[D(cΔt + L)·2r·v] (t triệt tiêu)\ncΔt + L = 4200·63 + 2,26×10⁶ ≈ 2,52×10⁶ J/kg\nh = 90 / (1000·2,52×10⁶·2·0,0015·0,002) ≈ 5,94 mm",
+     "tip": "Độ sâu vết cắt không phụ thuộc thời gian chiếu — t ở tử và mẫu triệt tiêu.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 10,
+      "title": "Tác dụng nhiệt của Laser"
+     }
+    }
+   ]
+  },
+  {
+   "id": "de-264",
+   "part": "bai-tap",
+   "label": "Đề 264",
+   "title": "Kiểm tra định kỳ – Đề 264",
+   "short": "Đề 264",
+   "icon": "svg:de-thi",
+   "num": 10,
+   "name": "Đề 264",
+   "questions": [
+    {
+     "id": "d264-1",
+     "num": 1,
+     "text": "Khi sử dụng xe cút kít vận chuyển vật nặng, xe thuộc loại đòn bẩy nào?",
+     "options": [
+      "A. Đòn bẩy loại 1",
+      "B. Đòn bẩy loại 2",
+      "C. Đòn bẩy loại 3",
+      "D. Không phải đòn bẩy"
+     ],
+     "correct": "B. Đòn bẩy loại 2",
+     "explain": "Xe cút kít: điểm tựa O là bánh xe (một đầu), tay nâng ở đầu kia, vật nặng trong thùng nằm ở khoảng giữa.\nĐiểm tựa ở một đầu, tải ở giữa → đòn bẩy loại 2.",
+     "tip": "Loại 1: điểm tựa ở giữa · Loại 2: TẢI ở giữa · Loại 3: LỰC ở giữa.",
+     "figure": null,
+     "exercise": false,
+     "dang": {
+      "num": 1,
+      "title": "Đòn bẩy & momen lực"
+     }
+    },
+    {
+     "id": "d264-2",
+     "num": 2,
+     "text": "Y tá ấn pittông bằng lực 35 N, bán kính 1,3 cm. Tính độ tăng áp suất truyền cho chất lỏng.",
+     "options": [
+      "A. 6,59 Pa",
+      "B. 6,59×10⁴ Pa",
+      "C. 2,07×10⁵ Pa",
+      "D. 2,64×10⁵ Pa"
+     ],
+     "correct": "B. 6,59×10⁴ Pa",
+     "explain": "Δp = F/S = F/(πr²)\nr = 1,3 cm = 0,013 m → S = π·0,013² ≈ 5,31×10⁻⁴ m²\nΔp = 35 / 5,31×10⁻⁴ ≈ 6,59×10⁴ Pa",
+     "tip": "Luôn đổi bán kính ra mét trước khi tính S = πr².",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 2,
+      "title": "Áp suất chất lỏng"
+     }
+    },
+    {
+     "id": "d264-3",
+     "num": 3,
+     "text": "Máu chảy trong động mạch chủ với vận tốc 35 cm/s, bán kính 1,0 cm. Tính lưu lượng theo ml/s.",
+     "options": [
+      "A. ≈ 27,49 ml/s",
+      "B. ≈ 35 ml/s",
+      "C. ≈ 110 ml/s",
+      "D. ≈ 219,9 ml/s"
+     ],
+     "correct": "C. ≈ 110 ml/s",
+     "explain": "Q = S·v = πr²·v (giữ đơn vị cm, cm/s → cm³/s = ml/s)\nQ = π·1²·35 ≈ 110 cm³/s ≈ 110 ml/s",
+     "tip": "1 cm³ = 1 ml — tính bằng cm và cm/s là ra thẳng ml/s.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 3,
+      "title": "Phương trình liên tục"
+     }
+    },
+    {
+     "id": "d264-4",
+     "num": 4,
+     "text": "Ống tiêm có đường kính pittông 16 mm, kim 2 mm. Nước ra với vận tốc 5 m/s. Cho ρ = 1000 kg/m³, p₀ = 10⁵ Pa; bỏ qua ma sát và trọng lực. Tính lực ấn pittông.",
+     "options": [
+      "A. ≈ 0,00251 N",
+      "B. ≈ 0,0393 N",
+      "C. ≈ 0,495 N",
+      "D. ≈ 2,51 N"
+     ],
+     "correct": "D. ≈ 2,51 N",
+     "explain": "Bernoulli (ống nằm ngang): p₀ + F/S₁ + ½ρv₁² = p₀ + ½ρv₂² → F = S₁·½ρ(v₂² − v₁²)\nLiên tục: v₁ = v₂·(d₂/d₁)² = 5·(2/16)² = 0,0781 m/s\nS₁ = πd₁²/4 = π·0,016²/4 ≈ 2,01×10⁻⁴ m²\nF = 2,01×10⁻⁴·½·1000·(5² − 0,0781²) ≈ 2,51 N",
+     "tip": "p₀ có ở cả hai vế nên triệt tiêu — không cần dùng giá trị 10⁵ Pa.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 4,
+      "title": "Phương trình Bernoulli"
+     }
+    },
+    {
+     "id": "d264-5",
+     "num": 5,
+     "text": "Bán kính động mạch giảm 15%, chiều dài tăng 30%. Muốn lưu lượng không đổi, hiệu áp suất phải thay đổi theo tỉ lệ nào?",
+     "options": [
+      "A. Giảm còn ≈ 0,4 lần",
+      "B. Tăng ≈ 1,8 lần",
+      "C. Tăng ≈ 1,92 lần",
+      "D. Tăng ≈ 2,49 lần"
+     ],
+     "correct": "D. Tăng ≈ 2,49 lần",
+     "explain": "Q = πR⁴Δp/(8ηl) không đổi → Δp tỉ lệ với l/R⁴\nR₂ = 0,85R₁ (giảm 15%), l₂ = 1,3l₁ (tăng 30%)\nΔp₂/Δp₁ = (l₂/l₁)·(R₁/R₂)⁴ = 1,3 / 0,85⁴ ≈ 2,49\n→ Hiệu áp suất phải tăng ≈ 2,49 lần.",
+     "tip": "Bán kính ảnh hưởng mũ 4: mạch hẹp một chút là hiệu áp phải tăng rất nhiều.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 5,
+      "title": "Công thức Poiseuille"
+     }
+    },
+    {
+     "id": "d264-6",
+     "num": 6,
+     "text": "Nước biển chảy qua ống đường kính 3 mm, thời gian giữa hai giọt 1,2 s. Cho σ = 0,073 N/m, ρ = 1000 kg/m³, g = 10 m/s². Nếu truyền hết chai trong 2 giờ, tính thể tích chai.",
+     "options": [
+      "A. ≈ 206,4 ml",
+      "B. ≈ 412,8 ml",
+      "C. ≈ 594,4 ml",
+      "D. ≈ 825,6 ml"
+     ],
+     "correct": "B. ≈ 412,8 ml",
+     "explain": "Giọt rơi khi trọng lượng = lực căng mặt ngoài: ρV₁g = σπd → V₁ = σπd/(ρg)\nV₁ = 0,073·π·0,003 / (1000·10) ≈ 6,88×10⁻⁸ m³\nSố giọt n = t/t₁ = 2·3600/1,2 = 6000 giọt\nV = n·V₁ ≈ 4,13×10⁻⁴ m³ ≈ 412,8 ml",
+     "tip": "1 m³ = 10⁶ ml. Chu vi miệng ống l = πd (d là đường kính).",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 6,
+      "title": "Hiện tượng bề mặt chất lỏng"
+     }
+    },
+    {
+     "id": "d264-7",
+     "num": 7,
+     "text": "Người nghe cách nơi gõ đường ray 2000 m. Vận tốc âm trong sắt 1376 m/s, trong không khí 320 m/s. Tính thời gian nghe qua sắt sớm hơn.",
+     "options": [
+      "A. ≈ 1,45 s",
+      "B. ≈ 1,89 s",
+      "C. ≈ 4,8 s",
+      "D. ≈ 6,25 s"
+     ],
+     "correct": "C. ≈ 4,8 s",
+     "explain": "Δt = s/v_kk − s/v_s\n= 2000/320 − 2000/1376 ≈ 6,25 − 1,453 ≈ 4,8 s",
+     "tip": "Âm truyền trong chất rắn nhanh hơn trong không khí → nghe qua đường ray trước.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 7,
+      "title": "Vận tốc truyền âm"
+     }
+    },
+    {
+     "id": "d264-8",
+     "num": 8,
+     "text": "Mức cường độ âm 122 dB tại 80 m. Muốn giảm xuống 97 dB, phải cách nguồn bao nhiêu mét?",
+     "options": [
+      "A. ≈ 100,6 m",
+      "B. ≈ 279,2 m",
+      "C. ≈ 337,4 m",
+      "D. ≈ 1422,6 m"
+     ],
+     "correct": "D. ≈ 1422,6 m",
+     "explain": "L₁ − L₂ = 20·log(r₂/r₁) → r₂ = r₁·10^((L₁−L₂)/20)\nr₂ = 80·10^(25/20) = 80·10^1,25 ≈ 1422,6 m",
+     "tip": "I tỉ lệ 1/r² nên 10·log(I₁/I₂) = 20·log(r₂/r₁).",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 8,
+      "title": "Mức cường độ âm"
+     }
+    },
+    {
+     "id": "d264-9",
+     "num": 9,
+     "text": "Nguồn âm 600 Hz chuyển động hướng về người quan sát với 70 m/s; người quan sát đứng yên. Vận tốc âm 340 m/s. Tính tần số thu được.",
+     "options": [
+      "A. ≈ 497,6 Hz",
+      "B. ≈ 755,6 Hz",
+      "C. ≈ 911,1 Hz",
+      "D. ≈ 1020 Hz"
+     ],
+     "correct": "B. ≈ 755,6 Hz",
+     "explain": "Nguồn chuyển động lại gần, máy thu đứng yên → tần số thu được tăng.\nf' = f·v/(v − v_s) = 600·340/(340 − 70) ≈ 755,6 Hz",
+     "tip": "Lại gần: tử (+), mẫu (−) → f' > f. Ra xa: tử (−), mẫu (+) → f' < f.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 9,
+      "title": "Hiệu ứng Doppler"
+     }
+    },
+    {
+     "id": "d264-10",
+     "num": 10,
+     "text": "Laser CO₂ công suất 120 W, bán kính chùm 1,0 mm, tốc độ quét 2,5 mm/s. Trong 2 s, nước được đun từ 37 °C đến 100 °C rồi hóa hơi. Cho c = 4200 J/(kg·°C), L = 2,26×10⁶ J/kg, ρ = 1000 kg/m³. Bỏ qua hao phí. Tính chiều sâu cực đại vết cắt.",
+     "options": [
+      "A. ≈ 4,75 mm",
+      "B. ≈ 9,51 mm",
+      "C. ≈ 10,62 mm",
+      "D. ≈ 19,01 mm"
+     ],
+     "correct": "B. ≈ 9,51 mm",
+     "explain": "Nhiệt lượng P·t làm nóng nước từ 37 °C lên 100 °C rồi hóa hơi: P·t = m(cΔt + L), m = D·V\nV = s·h với s = 2r·v·t → h = P/[D(cΔt + L)·2r·v] (t triệt tiêu)\ncΔt + L = 4200·63 + 2,26×10⁶ ≈ 2,52×10⁶ J/kg\nh = 120 / (1000·2,52×10⁶·2·0,001·0,0025) ≈ 9,51 mm",
+     "tip": "Độ sâu vết cắt không phụ thuộc thời gian chiếu — t ở tử và mẫu triệt tiêu.",
+     "figure": null,
+     "exercise": true,
+     "dang": {
+      "num": 10,
+      "title": "Tác dụng nhiệt của Laser"
+     }
+    }
+   ]
+  }
+ ]
+}

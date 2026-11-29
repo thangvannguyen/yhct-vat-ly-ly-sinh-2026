@@ -1,0 +1,126 @@
+{
+  "parts": [
+    {
+      "id": "ly-thuyet",
+      "title": "Lý thuyết",
+      "icon": "svg:nguyen-tu"
+    },
+    {
+      "id": "bai-tap",
+      "title": "Bài tập tính toán",
+      "icon": "svg:may-tinh"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "nang-luong",
+      "part": "ly-thuyet",
+      "label": "Bài 1",
+      "title": "Bài mở đầu. Sự biến đổi năng lượng trên cơ thể sống",
+      "short": "Biến đổi năng lượng",
+      "icon": "svg:nang-luong",
+      "source": {
+        "lesson": 1
+      }
+    },
+    {
+      "id": "chuyen-dong-vat-chat",
+      "part": "ly-thuyet",
+      "label": "Bài 2",
+      "title": "Chuyển động vật chất trong cơ thể",
+      "short": "Chuyển động vật chất",
+      "icon": "svg:tuan-hoan",
+      "source": {
+        "lesson": 2
+      }
+    },
+    {
+      "id": "dien-sinh-hoc",
+      "part": "ly-thuyet",
+      "label": "Bài 3",
+      "title": "Các hiện tượng điện sinh học và ứng dụng",
+      "short": "Điện sinh học",
+      "icon": "svg:dien-tim",
+      "source": {
+        "lesson": 3
+      }
+    },
+    {
+      "id": "hien-tuong-am",
+      "part": "ly-thuyet",
+      "label": "Bài 4",
+      "title": "Các hiện tượng âm trên cơ thể sống",
+      "short": "Hiện tượng âm",
+      "icon": "svg:sieu-am",
+      "source": {
+        "lesson": 4
+      }
+    },
+    {
+      "id": "anh-sang-quang-hoc",
+      "part": "ly-thuyet",
+      "label": "Bài 5",
+      "title": "Ánh sáng và tác dụng quang học trên cơ thể sống",
+      "short": "Ánh sáng – Quang học",
+      "icon": "svg:laser",
+      "source": {
+        "lesson": 5
+      }
+    },
+    {
+      "id": "buc-xa",
+      "part": "ly-thuyet",
+      "label": "Bài 6",
+      "title": "Bức xạ ion hóa và cơ thể sống",
+      "short": "Bức xạ ion hóa",
+      "icon": "svg:phong-xa",
+      "source": {
+        "lesson": 6
+      }
+    },
+    {
+      "id": "de-261",
+      "part": "bai-tap",
+      "label": "Đề 261",
+      "title": "Kiểm tra định kỳ – Đề 261",
+      "short": "Đề 261",
+      "icon": "svg:de-thi",
+      "source": {
+        "de": 261
+      }
+    },
+    {
+      "id": "de-262",
+      "part": "bai-tap",
+      "label": "Đề 262",
+      "title": "Kiểm tra định kỳ – Đề 262",
+      "short": "Đề 262",
+      "icon": "svg:de-thi",
+      "source": {
+        "de": 262
+      }
+    },
+    {
+      "id": "de-263",
+      "part": "bai-tap",
+      "label": "Đề 263",
+      "title": "Kiểm tra định kỳ – Đề 263",
+      "short": "Đề 263",
+      "icon": "svg:de-thi",
+      "source": {
+        "de": 263
+      }
+    },
+    {
+      "id": "de-264",
+      "part": "bai-tap",
+      "label": "Đề 264",
+      "title": "Kiểm tra định kỳ – Đề 264",
+      "short": "Đề 264",
+      "icon": "svg:de-thi",
+      "source": {
+        "de": 264
+      }
+    }
+  ]
+}

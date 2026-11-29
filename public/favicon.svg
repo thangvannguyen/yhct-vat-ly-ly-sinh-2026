@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <clipPath id="heart">
+      <path d="M32 54.5 C 17 44.5, 8.5 36, 8.5 25 C 8.5 15.5, 21 10.5, 32 20.5 C 43 10.5, 55.5 15.5, 55.5 25 C 55.5 36, 47 44.5, 32 54.5 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <!-- Vật Lý – Lý Sinh: trái tim (sự sống) với đường điện tim (tín hiệu vật lý) chạy xuyên qua.
+       Đường điện tim màu trắng ở ngoài, đổi sang đỏ khi đi qua trái tim. -->
+  <path d="M32 54.5 C 17 44.5, 8.5 36, 8.5 25 C 8.5 15.5, 21 10.5, 32 20.5 C 43 10.5, 55.5 15.5, 55.5 25 C 55.5 36, 47 44.5, 32 54.5 Z" fill="#ffffff"/>
+  <path d="M3 34 L 16 34 L 20 28.5 L 24 34 L 27 34 L 31.5 14 L 36.5 48 L 41 29.5 L 44 34 L 61 34" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3 34 L 16 34 L 20 28.5 L 24 34 L 27 34 L 31.5 14 L 36.5 48 L 41 29.5 L 44 34 L 61 34" fill="none" stroke="#ef4444" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#heart)"/>
+</svg>
