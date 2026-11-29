@@ -49,5 +49,5 @@ scripts/build_downloads.mjs        sinh PDF (Chrome) và Word cho trang "Toàn b
 
 - **localStorage dùng tiền tố `vlls_`.** Các web môn khác (`vskst_`, `shdt_`, `hs_`…) cùng chạy trên `thangvannguyen.github.io`; trùng tiền tố sẽ làm tiến độ đè lên nhau.
 - **Xem trước khi chia sẻ link (Zalo, Facebook, Messenger):** thẻ Open Graph trong `index.html`, ảnh `public/og-image.png` (1200×630). Đổi ảnh thì tăng số `?v=` trong các thẻ `og:image`/`twitter:image`, rồi bấm "Scrape Again" ở [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) để Facebook lấy ảnh mới.
-- **Google Analytics:** chưa bật. Tạo luồng dữ liệu mới cho web này rồi bỏ chú thích khối gtag trong `index.html` và thay `G-XXXXXXXXXX`.
+- **Google Analytics:** `G-8R8DWX2JND`, khai báo trong `index.html`. `Layout.jsx` gửi `page_view` mỗi lần đổi trang.
 - **Deploy:** push lên `main` → GitHub Actions (`.github/workflows/deploy.yml`) tạo file tải về, build và đăng lên GitHub Pages (bật Pages với nguồn "GitHub Actions" trong Settings của repo).
